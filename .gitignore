@@ -1,0 +1,15 @@
+# Secrets & credentials
+**/secrets.h
+**/secrets.py
+*.crt
+*.key
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS / IDE
+.DS_Store
+.vscode/
