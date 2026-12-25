@@ -31,10 +31,10 @@ def is_peak(minute_of_day):
     # Morning peak: 07:30-11:00, Evening peak: 17:00-21:00
     return (450 <= minute_of_day <= 660) or (1020 <= minute_of_day <= 1260)
 
-def generate_trains():
+def generate_trains(weekend=False):
     trains = []
-    start_min = 240   # 04:00 IST
-    end_min = 1430    # 23:50 IST
+    start_min = 300 if weekend else 240   # 05:00 IST on weekends, 04:00 IST on weekdays
+    end_min = 1430                        # 23:50 IST
 
     for line, st_list in STATIONS.items():
         n = len(st_list)
@@ -58,18 +58,22 @@ def generate_trains():
                     "dep": dep,
                     "s": stops,
                 })
-                headway = 8 if is_peak(dep) else 15
+                if weekend:
+                    headway = 20  # Slower weekend frequency
+                else:
+                    headway = 8 if is_peak(dep) else 15
                 dep += headway
                 seq += 1
 
     return trains
 
 def main():
-    version = int(datetime.now().strftime("%Y%m%d01"))
+    version = int(datetime.now().strftime("%Y%m%d02"))
     schedule = {
         "v": version,
         "st": STATIONS,
-        "t": generate_trains(),
+        "weekday": generate_trains(weekend=False),
+        "weekend": generate_trains(weekend=True),
     }
 
     out_path = "schedule.json"
@@ -77,7 +81,10 @@ def main():
         json.dump(schedule, f, separators=(",", ":"))
 
     total_st = sum(len(v) for v in STATIONS.values())
-    print(f"Wrote {out_path} | v={version} | stations={total_st} | trains={len(schedule['t'])}")
+    print(
+        f"Wrote {out_path} | v={version} | stations={total_st} | "
+        f"weekday={len(schedule['weekday'])} | weekend={len(schedule['weekend'])}"
+    )
 
 if __name__ == "__main__":
     main()
