@@ -22,10 +22,54 @@ const char* SCHEDULE_PATH = "/schedule.json";
 const char* SCHEDULE_TMP  = "/schedule.tmp";
 const char* SCHEDULE_URL  = "https://raw.githubusercontent.com/sajiddalvi/lobotomy/main/host/schedule.json";
 
+// IST offset: UTC+5:30 (no DST)
+const long IST_OFFSET_SEC = 5 * 3600 + 30 * 60;  // 19800s
+
 long localScheduleVersion = 0;
+int  lastCheckedMin       = -1;
+
+// Line indices and station bounds
+enum LineIdx : int {
+  LINE_NONE = -1,
+  LINE_W    = 0,
+  LINE_C    = 1,
+  LINE_H    = 2,
+  LINE_TH   = 3,
+  NUM_LINES
+};
+
+// Train direction from schedule.json ("d" field)
+enum TrainDir : uint8_t {
+  DIR_UP   = 0,  // green string
+  DIR_DOWN = 1,  // amber string
+  NUM_DIRS
+};
+
+// Visual state per station LED
+enum StationState : uint8_t {
+  ST_EMPTY      = 0,  // LED off
+  ST_IN_TRANSIT = 1,  // Dimmed (train between stops)
+  ST_AT_STATION = 2   // Full brightness (at stop for 1 minute)
+};
+
+constexpr size_t MAX_STATIONS_PER_LINE = 32;  // Harbour currently has the most (32)
+
+const char* LINE_NAMES[NUM_LINES] = {"W", "C", "H", "TH"};
+const char* DIR_NAMES[NUM_DIRS]   = {"UP", "DN"};
+
+StationState stationActive[NUM_LINES][MAX_STATIONS_PER_LINE][NUM_DIRS];
 
 WiFiClientSecure espClient;
 PubSubClient client(espClient);
+
+LineIdx lineToIdx(const char* l) {
+  if (!l || l[0] == '\0') return LINE_NONE;
+  if (l[0] == 'W') return LINE_W;
+  if (l[0] == 'C') return LINE_C;
+  if (l[0] == 'H') return LINE_H;
+  if (l[0] == 'T') return LINE_TH;  // "TH"
+  return LINE_NONE;
+}
 
 bool initLittleFS() {
   if (!LittleFS.begin(true)) {  // true = format if mount fails first time
@@ -120,8 +164,101 @@ bool downloadSchedule(const char* url) {
   }
 
   localScheduleVersion = newV;
+  lastCheckedMin = -1;  // Force immediate refresh on next loop()
   Serial.printf("[FS] Updated %s -> v=%ld\n", SCHEDULE_PATH, localScheduleVersion);
   return true;
+}
+
+void updateActiveTrains(int nowMin, bool isWeekend) {
+  memset(stationActive, ST_EMPTY, sizeof(stationActive));
+
+  File f = LittleFS.open(SCHEDULE_PATH, "r");
+  if (!f) {
+    Serial.println("[LED] Failed to open schedule.json");
+    return;
+  }
+
+  // Jump straight to "weekday":[ or "weekend":[
+  const char* targetKey = isWeekend ? "\"weekend\":[" : "\"weekday\":[";
+  if (!f.find(targetKey)) {
+    Serial.printf("[LED] Key %s not found\n", targetKey);
+    f.close();
+    return;
+  }
+
+  JsonDocument trainDoc;
+  int activeCount = 0;
+
+  while (f.available()) {
+    DeserializationError err = deserializeJson(trainDoc, f);
+    if (err) break;  // End of array or EOF
+
+    int dep = trainDoc["dep"] | -1;
+    int delta = nowMin - dep;
+    if (delta >= 0) {
+      JsonArray stops = trainDoc["s"].as<JsonArray>();
+      if (!stops.isNull() && stops.size() > 0) {
+        int lastOffset = stops[stops.size() - 1][1] | 0;
+        if (delta <= lastOffset) {
+          LineIdx lIdx = lineToIdx(trainDoc["l"] | "");
+          int dir      = trainDoc["d"] | DIR_UP;
+
+          int bestStIdx = -1;
+          int bestStOff = -1;
+          for (JsonArray stop : stops) {
+            int stIdx = stop[0];
+            int stOff = stop[1];
+            if (stOff <= delta) {
+              bestStIdx = stIdx;
+              bestStOff = stOff;
+            } else {
+              break;  // stops are in ascending time order
+            }
+          }
+
+          if (bestStIdx >= 0 && lIdx != LINE_NONE && bestStIdx < MAX_STATIONS_PER_LINE &&
+              dir >= 0 && dir < NUM_DIRS) {
+            // Full 1-minute stop duration
+            StationState newState = (bestStOff == delta) ? ST_AT_STATION : ST_IN_TRANSIT;
+            // Don't downgrade an already-bright station if another train is in transit there
+            if (newState > stationActive[lIdx][bestStIdx][dir]) {
+              stationActive[lIdx][bestStIdx][dir] = newState;
+            }
+            activeCount++;
+          }
+        }
+      }
+    }
+
+    int c = f.peek();
+    if (c == ',') {
+      f.read();
+    } else if (c == ']') {
+      break;
+    }
+  }
+
+  f.close();
+  Serial.printf("[LED] min=%d (%s) -> %d active train markers\n",
+                nowMin, isWeekend ? "weekend" : "weekday", activeCount);
+}
+
+void renderLEDs() {
+  Serial.println("[LED] stationActive snapshot (station 0 -> 31, 0=off 1=transit X=at stop):");
+  for (int l = 0; l < NUM_LINES; l++) {
+    for (int d = 0; d < NUM_DIRS; d++) {
+      char states[MAX_STATIONS_PER_LINE + 1];
+      for (int s = 0; s < MAX_STATIONS_PER_LINE; s++) {
+        StationState st = stationActive[l][s][d];
+        states[s] = (st == ST_AT_STATION) ? 'X' : (st == ST_IN_TRANSIT ? '1' : '0');
+      }
+      states[MAX_STATIONS_PER_LINE] = '\0';
+      Serial.printf("[LED] %-2s %-2s: %s\n", LINE_NAMES[l], DIR_NAMES[d], states);
+    }
+  }
+
+  // Next: map stationActive[l][s][DIR_UP / DIR_DOWN]
+  // (ST_EMPTY / ST_IN_TRANSIT / ST_AT_STATION) to your physical LED strings
 }
 
 void publishOnlineStatus() {
@@ -167,8 +304,8 @@ void callback(char* topic, byte* payload, unsigned int length) {
 }
 
 void syncTimeNTP() {
-  // TLS certificate validation requires a valid current clock
-  configTime(0, 0, "pool.ntp.org", "time.nist.gov");
+  // TLS certificate validation requires a valid current clock; offset set to IST (+05:30)
+  configTime(IST_OFFSET_SEC, 0, "pool.ntp.org", "time.nist.gov");
   Serial.print("Syncing NTP time");
   time_t now = time(nullptr);
   while (now < 1700000000) {
@@ -176,7 +313,13 @@ void syncTimeNTP() {
     Serial.print(".");
     now = time(nullptr);
   }
-  Serial.println("\nTime synced.");
+  struct tm timeinfo;
+  if (getLocalTime(&timeinfo)) {
+    Serial.printf("\nTime synced (IST): %02d:%02d:%02d (wday=%d)\n",
+                  timeinfo.tm_hour, timeinfo.tm_min, timeinfo.tm_sec, timeinfo.tm_wday);
+  } else {
+    Serial.println("\nTime synced.");
+  }
 }
 
 void reconnectMQTT() {
@@ -237,4 +380,14 @@ void loop() {
     reconnectMQTT();
   }
   client.loop();
+
+  struct tm timeinfo;
+  if (getLocalTime(&timeinfo) && timeinfo.tm_min != lastCheckedMin) {
+    lastCheckedMin = timeinfo.tm_min;
+    int nowMin = timeinfo.tm_hour * 60 + timeinfo.tm_min;
+    bool isWeekend = (timeinfo.tm_wday == 0 || timeinfo.tm_wday == 6);
+    updateActiveTrains(nowMin, isWeekend);
+    renderLEDs();
+  }
 }
+
