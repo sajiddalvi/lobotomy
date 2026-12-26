@@ -1,0 +1,5 @@
+data/*.zip
+data/ref/
+out/schedule-*.json
+out/map/*.png
+out/map/index.html

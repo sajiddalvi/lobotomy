@@ -1,0 +1,319 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="geo" viewBox="0 0 2928 4132" width="2928" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polyline fill="none" stroke="#e07b00" stroke-width="5" stroke-opacity=".75" points="615.0,3475.3 604.6,3442.4 588.1,3423.0 580.8,3386.1 591.3,3366.2 606.1,3324.8 624.4,3282.7 641.4,3245.0 662.3,3207.4 673.9,3179.9 673.7,3138.8 654.4,3092.9 653.9,3050.5 659.0,3008.0 665.8,2949.2 673.1,2885.8 680.7,2833.3 684.4,2785.6 682.6,2741.3 679.7,2671.4 689.2,2615.7 706.1,2535.9 713.0,2470.9 702.2,2367.4 692.1,2276.3 673.4,2145.4 629.7,2044.3 589.1,1931.6 568.7,1811.9 683.9,1609.2 599.1,1422.1 506.4,1271.9 448.2,1035.6 413.6,850.4 416.7,713.7 421.8,443.3 362.2,96.0"/>
+<polyline fill="none" stroke="#1f5fbf" stroke-width="5" stroke-opacity=".75" points="641.0,3459.3 648.2,3421.5 651.8,3393.9 632.0,3343.7 631.6,3309.8 632.2,3288.9 646.7,3238.5 662.9,3213.3 684.4,3181.1 724.0,3120.0 772.6,3060.0 826.1,3014.3 860.1,2994.7 919.4,2912.1 919.5,2857.2 948.5,2812.1 975.7,2774.0 1006.0,2718.0 1063.5,2672.1 1125.6,2644.2 1206.3,2661.1 1261.7,2664.9 1374.7,2589.1 1396.7,2571.1 1432.5,2544.8 1531.5,2514.2"/>
+<polyline fill="none" stroke="#1f5fbf" stroke-width="5" stroke-opacity=".75" points="1531.5,2514.2 1586.7,2537.9 1628.9,2571.7 1694.1,2596.7 1857.8,2735.7 2044.9,2967.0 2096.3,3065.6 2097.8,3181.1 2137.1,3363.1 2105.4,3557.0 2105.0,3638.9 2099.2,3766.3 2103.6,3802.8 2148.4,3878.2 2181.2,3945.8"/>
+<polyline fill="none" stroke="#1f5fbf" stroke-width="5" stroke-opacity=".75" points="1531.5,2514.2 1613.8,2489.4 1656.6,2410.3 1749.6,2320.5 1797.8,2127.4 1944.0,1968.0 2066.3,1861.7 2127.5,1657.5 2199.8,1507.8 2325.4,1412.2 2413.3,1258.1 2566.1,1194.5"/>
+<polyline fill="none" stroke="#0a8f7a" stroke-width="5" stroke-opacity=".75" points="641.0,3459.3 648.2,3421.5 651.8,3393.9 667.5,3373.0 666.1,3340.7 665.5,3309.9 697.3,3272.8 710.8,3217.2"/>
+<polyline fill="none" stroke="#0a8f7a" stroke-width="5" stroke-opacity=".75" points="710.8,3217.2 727.2,3147.3 741.6,3103.2 772.6,3060.0 806.1,3058.4 838.3,3068.5 880.3,3091.7 930.6,3114.6 1132.9,3066.3 1165.4,3057.7 1191.8,3090.1 1191.5,3161.4 1194.5,3199.1 1254.8,3208.1 1315.7,3186.2 1380.1,3216.3 1424.3,3245.4 1507.0,3302.7"/>
+<polyline fill="none" stroke="#0a8f7a" stroke-width="5" stroke-opacity=".75" points="710.8,3217.2 707.3,3167.5 673.7,3138.8 654.4,3092.9 653.9,3050.5 659.0,3008.0 665.8,2949.2 673.1,2885.8 680.7,2833.3 684.4,2785.6 682.6,2741.3"/>
+<polyline fill="none" stroke="#8a3fbf" stroke-width="5" stroke-opacity=".75" points="1063.5,2672.1 1119.9,2690.4 1134.9,2761.6 1145.1,2831.6 1157.9,2896.7 1170.8,2938.5 1190.1,3025.2 1165.4,3057.7 1132.9,3066.3 1191.8,3090.1 1191.5,3161.4 1194.5,3199.1 1254.8,3208.1 1315.7,3186.2 1380.1,3216.3 1424.3,3245.4 1507.0,3302.7"/>
+<polyline fill="none" stroke="#d6336c" stroke-width="5" stroke-opacity=".75" points="1191.5,3161.4 1194.5,3199.1 1254.8,3208.1 1240.3,3301.1 1210.3,3348.3 1179.3,3397.2 1184.5,3559.3 1099.8,3595.1 1030.2,3648.6 993.3,3657.9"/>
+<circle cx="615.0" cy="3475.3" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="601.0" y="3479.3" font-size="13" text-anchor="end" fill="#222">Churchgate <tspan fill="#e07b00" font-weight="bold">0</tspan></text>
+<circle cx="604.6" cy="3442.4" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="590.6" y="3446.4" font-size="13" text-anchor="end" fill="#222">Marine Lines <tspan fill="#e07b00" font-weight="bold">1</tspan></text>
+<circle cx="588.1" cy="3423.0" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="574.1" y="3427.0" font-size="13" text-anchor="end" fill="#222">Charni Road <tspan fill="#e07b00" font-weight="bold">2</tspan></text>
+<circle cx="580.8" cy="3386.1" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="566.8" y="3390.1" font-size="13" text-anchor="end" fill="#222">Grant Road <tspan fill="#e07b00" font-weight="bold">3</tspan></text>
+<circle cx="591.3" cy="3366.2" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="577.3" y="3370.2" font-size="13" text-anchor="end" fill="#222">Mumbai Central <tspan fill="#e07b00" font-weight="bold">4</tspan></text>
+<circle cx="606.1" cy="3324.8" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="592.1" y="3328.8" font-size="13" text-anchor="end" fill="#222">Mahalaxmi <tspan fill="#e07b00" font-weight="bold">5</tspan></text>
+<circle cx="624.4" cy="3282.7" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="610.4" y="3286.7" font-size="13" text-anchor="end" fill="#222">Lower Parel <tspan fill="#e07b00" font-weight="bold">6</tspan></text>
+<circle cx="641.4" cy="3245.0" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="627.4" y="3249.0" font-size="13" text-anchor="end" fill="#222">Prabhadevi <tspan fill="#e07b00" font-weight="bold">7</tspan></text>
+<circle cx="662.3" cy="3207.4" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="648.3" y="3211.4" font-size="13" text-anchor="end" fill="#222">Dadar <tspan fill="#e07b00" font-weight="bold">8</tspan></text>
+<circle cx="673.9" cy="3179.9" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="659.9" y="3183.9" font-size="13" text-anchor="end" fill="#222">Matunga Road <tspan fill="#e07b00" font-weight="bold">9</tspan></text>
+<circle cx="673.7" cy="3138.8" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="659.7" y="3142.8" font-size="13" text-anchor="end" fill="#222">Mahim Junction <tspan fill="#e07b00" font-weight="bold">10</tspan></text>
+<circle cx="654.4" cy="3092.9" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="640.4" y="3096.9" font-size="13" text-anchor="end" fill="#222">Bandra <tspan fill="#e07b00" font-weight="bold">11</tspan></text>
+<circle cx="653.9" cy="3050.5" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="639.9" y="3054.5" font-size="13" text-anchor="end" fill="#222">Khar Road <tspan fill="#e07b00" font-weight="bold">12</tspan></text>
+<circle cx="659.0" cy="3008.0" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="645.0" y="3012.0" font-size="13" text-anchor="end" fill="#222">Santacruz <tspan fill="#e07b00" font-weight="bold">13</tspan></text>
+<circle cx="665.8" cy="2949.2" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="651.8" y="2953.2" font-size="13" text-anchor="end" fill="#222">Vile Parle <tspan fill="#e07b00" font-weight="bold">14</tspan></text>
+<circle cx="673.1" cy="2885.8" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="659.1" y="2889.8" font-size="13" text-anchor="end" fill="#222">Andheri <tspan fill="#e07b00" font-weight="bold">15</tspan></text>
+<circle cx="680.7" cy="2833.3" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="666.7" y="2837.3" font-size="13" text-anchor="end" fill="#222">Jogeshwari <tspan fill="#e07b00" font-weight="bold">16</tspan></text>
+<circle cx="684.4" cy="2785.6" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="670.4" y="2789.6" font-size="13" text-anchor="end" fill="#222">Ram Mandir <tspan fill="#e07b00" font-weight="bold">17</tspan></text>
+<circle cx="682.6" cy="2741.3" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="668.6" y="2745.3" font-size="13" text-anchor="end" fill="#222">Goregaon <tspan fill="#e07b00" font-weight="bold">18</tspan></text>
+<circle cx="679.7" cy="2671.4" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="665.7" y="2675.4" font-size="13" text-anchor="end" fill="#222">Malad <tspan fill="#e07b00" font-weight="bold">19</tspan></text>
+<circle cx="689.2" cy="2615.7" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="675.2" y="2619.7" font-size="13" text-anchor="end" fill="#222">Kandivli <tspan fill="#e07b00" font-weight="bold">20</tspan></text>
+<circle cx="706.1" cy="2535.9" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="692.1" y="2539.9" font-size="13" text-anchor="end" fill="#222">Borivali <tspan fill="#e07b00" font-weight="bold">21</tspan></text>
+<circle cx="713.0" cy="2470.9" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="699.0" y="2474.9" font-size="13" text-anchor="end" fill="#222">Dahisar <tspan fill="#e07b00" font-weight="bold">22</tspan></text>
+<circle cx="702.2" cy="2367.4" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="688.2" y="2371.4" font-size="13" text-anchor="end" fill="#222">Mira Road <tspan fill="#e07b00" font-weight="bold">23</tspan></text>
+<circle cx="692.1" cy="2276.3" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="678.1" y="2280.3" font-size="13" text-anchor="end" fill="#222">Bhayandar <tspan fill="#e07b00" font-weight="bold">24</tspan></text>
+<circle cx="673.4" cy="2145.4" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="659.4" y="2149.4" font-size="13" text-anchor="end" fill="#222">Naigaon <tspan fill="#e07b00" font-weight="bold">25</tspan></text>
+<circle cx="629.7" cy="2044.3" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="615.7" y="2048.3" font-size="13" text-anchor="end" fill="#222">Vasai Road <tspan fill="#e07b00" font-weight="bold">26</tspan></text>
+<circle cx="589.1" cy="1931.6" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="575.1" y="1935.6" font-size="13" text-anchor="end" fill="#222">Nallasopara <tspan fill="#e07b00" font-weight="bold">27</tspan></text>
+<circle cx="568.7" cy="1811.9" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="554.7" y="1815.9" font-size="13" text-anchor="end" fill="#222">Virar <tspan fill="#e07b00" font-weight="bold">28</tspan></text>
+<circle cx="683.9" cy="1609.2" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="669.9" y="1613.2" font-size="13" text-anchor="end" fill="#222">Vaitarna <tspan fill="#e07b00" font-weight="bold">29</tspan></text>
+<circle cx="599.1" cy="1422.1" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="585.1" y="1426.1" font-size="13" text-anchor="end" fill="#222">Saphale <tspan fill="#e07b00" font-weight="bold">30</tspan></text>
+<circle cx="506.4" cy="1271.9" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="492.4" y="1275.9" font-size="13" text-anchor="end" fill="#222">Kelve Road <tspan fill="#e07b00" font-weight="bold">31</tspan></text>
+<circle cx="448.2" cy="1035.6" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="434.2" y="1039.6" font-size="13" text-anchor="end" fill="#222">Palghar <tspan fill="#e07b00" font-weight="bold">32</tspan></text>
+<circle cx="413.6" cy="850.4" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="399.6" y="854.4" font-size="13" text-anchor="end" fill="#222">Umroli <tspan fill="#e07b00" font-weight="bold">33</tspan></text>
+<circle cx="416.7" cy="713.7" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="402.7" y="717.7" font-size="13" text-anchor="end" fill="#222">Boisar <tspan fill="#e07b00" font-weight="bold">34</tspan></text>
+<circle cx="421.8" cy="443.3" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="407.8" y="447.3" font-size="13" text-anchor="end" fill="#222">Vangaon <tspan fill="#e07b00" font-weight="bold">35</tspan></text>
+<circle cx="362.2" cy="96.0" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<text x="348.2" y="100.0" font-size="13" text-anchor="end" fill="#222">Dahanu Road <tspan fill="#e07b00" font-weight="bold">36</tspan></text>
+<circle cx="641.0" cy="3459.3" r="9" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="655.0" y="3457.3" font-size="13" text-anchor="start" fill="#222">Chhatrapati Shivaji Maharaj Terminus <tspan fill="#1f5fbf" font-weight="bold">37</tspan></text>
+<circle cx="648.2" cy="3421.5" r="9" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="662.2" y="3419.5" font-size="13" text-anchor="start" fill="#222">Masjid <tspan fill="#1f5fbf" font-weight="bold">38</tspan></text>
+<circle cx="651.8" cy="3393.9" r="9" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="665.8" y="3391.9" font-size="13" text-anchor="start" fill="#222">Sandhurst Road <tspan fill="#1f5fbf" font-weight="bold">39</tspan></text>
+<circle cx="632.0" cy="3343.7" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="646.0" y="3341.7" font-size="13" text-anchor="start" fill="#222">Byculla <tspan fill="#1f5fbf" font-weight="bold">40</tspan></text>
+<circle cx="631.6" cy="3309.8" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="645.6" y="3307.8" font-size="13" text-anchor="start" fill="#222">Chinchpokli <tspan fill="#1f5fbf" font-weight="bold">41</tspan></text>
+<circle cx="632.2" cy="3288.9" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="646.2" y="3286.9" font-size="13" text-anchor="start" fill="#222">Currey Road <tspan fill="#1f5fbf" font-weight="bold">42</tspan></text>
+<circle cx="646.7" cy="3238.5" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="660.7" y="3236.5" font-size="13" text-anchor="start" fill="#222">Parel <tspan fill="#1f5fbf" font-weight="bold">43</tspan></text>
+<circle cx="662.9" cy="3213.3" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="676.9" y="3211.3" font-size="13" text-anchor="start" fill="#222">Dadar <tspan fill="#1f5fbf" font-weight="bold">44</tspan></text>
+<circle cx="684.4" cy="3181.1" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="698.4" y="3179.1" font-size="13" text-anchor="start" fill="#222">Matunga <tspan fill="#1f5fbf" font-weight="bold">45</tspan></text>
+<circle cx="724.0" cy="3120.0" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="738.0" y="3118.0" font-size="13" text-anchor="start" fill="#222">Sion <tspan fill="#1f5fbf" font-weight="bold">46</tspan></text>
+<circle cx="772.6" cy="3060.0" r="9" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="786.6" y="3058.0" font-size="13" text-anchor="start" fill="#222">Kurla <tspan fill="#1f5fbf" font-weight="bold">47</tspan></text>
+<circle cx="826.1" cy="3014.3" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="840.1" y="3012.3" font-size="13" text-anchor="start" fill="#222">Vidyavihar <tspan fill="#1f5fbf" font-weight="bold">48</tspan></text>
+<circle cx="860.1" cy="2994.7" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="874.1" y="2992.7" font-size="13" text-anchor="start" fill="#222">Ghatkopar <tspan fill="#1f5fbf" font-weight="bold">49</tspan></text>
+<circle cx="919.4" cy="2912.1" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="933.4" y="2910.1" font-size="13" text-anchor="start" fill="#222">Vikhroli <tspan fill="#1f5fbf" font-weight="bold">50</tspan></text>
+<circle cx="919.5" cy="2857.2" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="933.5" y="2855.2" font-size="13" text-anchor="start" fill="#222">Kanjur Marg <tspan fill="#1f5fbf" font-weight="bold">51</tspan></text>
+<circle cx="948.5" cy="2812.1" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="962.5" y="2810.1" font-size="13" text-anchor="start" fill="#222">Bhandup <tspan fill="#1f5fbf" font-weight="bold">52</tspan></text>
+<circle cx="975.7" cy="2774.0" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="989.7" y="2772.0" font-size="13" text-anchor="start" fill="#222">Nahur <tspan fill="#1f5fbf" font-weight="bold">53</tspan></text>
+<circle cx="1006.0" cy="2718.0" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1020.0" y="2716.0" font-size="13" text-anchor="start" fill="#222">Mulund <tspan fill="#1f5fbf" font-weight="bold">54</tspan></text>
+<circle cx="1063.5" cy="2672.1" r="9" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1077.5" y="2670.1" font-size="13" text-anchor="start" fill="#222">Thane <tspan fill="#1f5fbf" font-weight="bold">55</tspan></text>
+<circle cx="1125.6" cy="2644.2" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1139.6" y="2642.2" font-size="13" text-anchor="start" fill="#222">Kalwa <tspan fill="#1f5fbf" font-weight="bold">56</tspan></text>
+<circle cx="1206.3" cy="2661.1" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1220.3" y="2659.1" font-size="13" text-anchor="start" fill="#222">Mumbra <tspan fill="#1f5fbf" font-weight="bold">57</tspan></text>
+<circle cx="1261.7" cy="2664.9" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1275.7" y="2662.9" font-size="13" text-anchor="start" fill="#222">Diva Junction <tspan fill="#1f5fbf" font-weight="bold">58</tspan></text>
+<circle cx="1374.7" cy="2589.1" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1388.7" y="2587.1" font-size="13" text-anchor="start" fill="#222">Kopar <tspan fill="#1f5fbf" font-weight="bold">59</tspan></text>
+<circle cx="1396.7" cy="2571.1" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1410.7" y="2569.1" font-size="13" text-anchor="start" fill="#222">Dombivli <tspan fill="#1f5fbf" font-weight="bold">60</tspan></text>
+<circle cx="1432.5" cy="2544.8" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1446.5" y="2542.8" font-size="13" text-anchor="start" fill="#222">Thakurli <tspan fill="#1f5fbf" font-weight="bold">61</tspan></text>
+<circle cx="1531.5" cy="2514.2" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1545.5" y="2512.2" font-size="13" text-anchor="start" fill="#222">Kalyan Junction <tspan fill="#1f5fbf" font-weight="bold">62</tspan></text>
+<circle cx="1586.7" cy="2537.9" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1600.7" y="2535.9" font-size="13" text-anchor="start" fill="#222">Vithalwadi <tspan fill="#1f5fbf" font-weight="bold">63</tspan></text>
+<circle cx="1628.9" cy="2571.7" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1642.9" y="2569.7" font-size="13" text-anchor="start" fill="#222">Ulhasnagar <tspan fill="#1f5fbf" font-weight="bold">64</tspan></text>
+<circle cx="1694.1" cy="2596.7" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1708.1" y="2594.7" font-size="13" text-anchor="start" fill="#222">Ambarnath <tspan fill="#1f5fbf" font-weight="bold">65</tspan></text>
+<circle cx="1857.8" cy="2735.7" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1871.8" y="2733.7" font-size="13" text-anchor="start" fill="#222">Badlapur <tspan fill="#1f5fbf" font-weight="bold">66</tspan></text>
+<circle cx="2044.9" cy="2967.0" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2058.9" y="2965.0" font-size="13" text-anchor="start" fill="#222">Vangani <tspan fill="#1f5fbf" font-weight="bold">67</tspan></text>
+<circle cx="2096.3" cy="3065.6" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2110.3" y="3063.6" font-size="13" text-anchor="start" fill="#222">Shelu <tspan fill="#1f5fbf" font-weight="bold">68</tspan></text>
+<circle cx="2097.8" cy="3181.1" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2111.8" y="3179.1" font-size="13" text-anchor="start" fill="#222">Neral Junction <tspan fill="#1f5fbf" font-weight="bold">69</tspan></text>
+<circle cx="2137.1" cy="3363.1" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2151.1" y="3361.1" font-size="13" text-anchor="start" fill="#222">Bhivpuri Road <tspan fill="#1f5fbf" font-weight="bold">70</tspan></text>
+<circle cx="2105.4" cy="3557.0" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2119.4" y="3555.0" font-size="13" text-anchor="start" fill="#222">Karjat <tspan fill="#1f5fbf" font-weight="bold">71</tspan></text>
+<circle cx="2105.0" cy="3638.9" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2119.0" y="3636.9" font-size="13" text-anchor="start" fill="#222">Palasdhari <tspan fill="#1f5fbf" font-weight="bold">72</tspan></text>
+<circle cx="2099.2" cy="3766.3" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2113.2" y="3764.3" font-size="13" text-anchor="start" fill="#222">Kelavli <tspan fill="#1f5fbf" font-weight="bold">73</tspan></text>
+<circle cx="2103.6" cy="3802.8" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2117.6" y="3800.8" font-size="13" text-anchor="start" fill="#222">Dolavli <tspan fill="#1f5fbf" font-weight="bold">74</tspan></text>
+<circle cx="2148.4" cy="3878.2" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2162.4" y="3876.2" font-size="13" text-anchor="start" fill="#222">Lowjee <tspan fill="#1f5fbf" font-weight="bold">75</tspan></text>
+<circle cx="2181.2" cy="3945.8" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2195.2" y="3943.8" font-size="13" text-anchor="start" fill="#222">Khopoli <tspan fill="#1f5fbf" font-weight="bold">76</tspan></text>
+<circle cx="1613.8" cy="2489.4" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1627.8" y="2487.4" font-size="13" text-anchor="start" fill="#222">Shahad <tspan fill="#1f5fbf" font-weight="bold">77</tspan></text>
+<circle cx="1656.6" cy="2410.3" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1670.6" y="2408.3" font-size="13" text-anchor="start" fill="#222">Ambivli <tspan fill="#1f5fbf" font-weight="bold">78</tspan></text>
+<circle cx="1749.6" cy="2320.5" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1763.6" y="2318.5" font-size="13" text-anchor="start" fill="#222">Titwala <tspan fill="#1f5fbf" font-weight="bold">79</tspan></text>
+<circle cx="1797.8" cy="2127.4" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1811.8" y="2125.4" font-size="13" text-anchor="start" fill="#222">Khadavli <tspan fill="#1f5fbf" font-weight="bold">80</tspan></text>
+<circle cx="1944.0" cy="1968.0" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="1958.0" y="1966.0" font-size="13" text-anchor="start" fill="#222">Vasind <tspan fill="#1f5fbf" font-weight="bold">81</tspan></text>
+<circle cx="2066.3" cy="1861.7" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2080.3" y="1859.7" font-size="13" text-anchor="start" fill="#222">Asangaon <tspan fill="#1f5fbf" font-weight="bold">82</tspan></text>
+<circle cx="2127.5" cy="1657.5" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2141.5" y="1655.5" font-size="13" text-anchor="start" fill="#222">Atgaon <tspan fill="#1f5fbf" font-weight="bold">83</tspan></text>
+<circle cx="2199.8" cy="1507.8" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2213.8" y="1505.8" font-size="13" text-anchor="start" fill="#222">Thansit <tspan fill="#1f5fbf" font-weight="bold">84</tspan></text>
+<circle cx="2325.4" cy="1412.2" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2339.4" y="1410.2" font-size="13" text-anchor="start" fill="#222">Khardi <tspan fill="#1f5fbf" font-weight="bold">85</tspan></text>
+<circle cx="2413.3" cy="1258.1" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2427.3" y="1256.1" font-size="13" text-anchor="start" fill="#222">Umbermali <tspan fill="#1f5fbf" font-weight="bold">86</tspan></text>
+<circle cx="2566.1" cy="1194.5" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<text x="2580.1" y="1192.5" font-size="13" text-anchor="start" fill="#222">Kasara <tspan fill="#1f5fbf" font-weight="bold">87</tspan></text>
+<circle cx="641.0" cy="3459.3" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="655.0" y="3471.3" font-size="13" text-anchor="start" fill="#222">Chhatrapati Shivaji Maharaj Terminus <tspan fill="#0a8f7a" font-weight="bold">88</tspan></text>
+<circle cx="648.2" cy="3421.5" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="662.2" y="3433.5" font-size="13" text-anchor="start" fill="#222">Masjid <tspan fill="#0a8f7a" font-weight="bold">89</tspan></text>
+<circle cx="651.8" cy="3393.9" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="665.8" y="3405.9" font-size="13" text-anchor="start" fill="#222">Sandhurst Road <tspan fill="#0a8f7a" font-weight="bold">90</tspan></text>
+<circle cx="667.5" cy="3373.0" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="681.5" y="3385.0" font-size="13" text-anchor="start" fill="#222">Dockyard Road <tspan fill="#0a8f7a" font-weight="bold">91</tspan></text>
+<circle cx="666.1" cy="3340.7" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="680.1" y="3352.7" font-size="13" text-anchor="start" fill="#222">Reay Road <tspan fill="#0a8f7a" font-weight="bold">92</tspan></text>
+<circle cx="665.5" cy="3309.9" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="679.5" y="3321.9" font-size="13" text-anchor="start" fill="#222">Cotton Green <tspan fill="#0a8f7a" font-weight="bold">93</tspan></text>
+<circle cx="697.3" cy="3272.8" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="711.3" y="3284.8" font-size="13" text-anchor="start" fill="#222">Sewri <tspan fill="#0a8f7a" font-weight="bold">94</tspan></text>
+<circle cx="710.8" cy="3217.2" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="724.8" y="3229.2" font-size="13" text-anchor="start" fill="#222">Wadala Road <tspan fill="#0a8f7a" font-weight="bold">95</tspan></text>
+<circle cx="727.2" cy="3147.3" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="741.2" y="3159.3" font-size="13" text-anchor="start" fill="#222">Guru Tegh Bahadur Nagar <tspan fill="#0a8f7a" font-weight="bold">96</tspan></text>
+<circle cx="741.6" cy="3103.2" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="755.6" y="3115.2" font-size="13" text-anchor="start" fill="#222">Chunabhatti <tspan fill="#0a8f7a" font-weight="bold">97</tspan></text>
+<circle cx="772.6" cy="3060.0" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="786.6" y="3072.0" font-size="13" text-anchor="start" fill="#222">Kurla <tspan fill="#0a8f7a" font-weight="bold">98</tspan></text>
+<circle cx="806.1" cy="3058.4" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="820.1" y="3070.4" font-size="13" text-anchor="start" fill="#222">Tilak Nagar <tspan fill="#0a8f7a" font-weight="bold">99</tspan></text>
+<circle cx="838.3" cy="3068.5" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="852.3" y="3080.5" font-size="13" text-anchor="start" fill="#222">Chembur <tspan fill="#0a8f7a" font-weight="bold">100</tspan></text>
+<circle cx="880.3" cy="3091.7" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="894.3" y="3103.7" font-size="13" text-anchor="start" fill="#222">Govandi <tspan fill="#0a8f7a" font-weight="bold">101</tspan></text>
+<circle cx="930.6" cy="3114.6" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="944.6" y="3126.6" font-size="13" text-anchor="start" fill="#222">Mankhurd <tspan fill="#0a8f7a" font-weight="bold">102</tspan></text>
+<circle cx="1132.9" cy="3066.3" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="1146.9" y="3078.3" font-size="13" text-anchor="start" fill="#222">Vashi <tspan fill="#0a8f7a" font-weight="bold">103</tspan></text>
+<circle cx="1165.4" cy="3057.7" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="1179.4" y="3069.7" font-size="13" text-anchor="start" fill="#222">Sanpada <tspan fill="#0a8f7a" font-weight="bold">104</tspan></text>
+<circle cx="1191.8" cy="3090.1" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="1205.8" y="3102.1" font-size="13" text-anchor="start" fill="#222">Juinagar <tspan fill="#0a8f7a" font-weight="bold">105</tspan></text>
+<circle cx="1191.5" cy="3161.4" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="1205.5" y="3173.4" font-size="13" text-anchor="start" fill="#222">Nerul <tspan fill="#0a8f7a" font-weight="bold">106</tspan></text>
+<circle cx="1194.5" cy="3199.1" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="1208.5" y="3211.1" font-size="13" text-anchor="start" fill="#222">Seawoods-Darave-Karave <tspan fill="#0a8f7a" font-weight="bold">107</tspan></text>
+<circle cx="1254.8" cy="3208.1" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="1268.8" y="3220.1" font-size="13" text-anchor="start" fill="#222">CBD Belapur <tspan fill="#0a8f7a" font-weight="bold">108</tspan></text>
+<circle cx="1315.7" cy="3186.2" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="1329.7" y="3198.2" font-size="13" text-anchor="start" fill="#222">Kharghar <tspan fill="#0a8f7a" font-weight="bold">109</tspan></text>
+<circle cx="1380.1" cy="3216.3" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="1394.1" y="3228.3" font-size="13" text-anchor="start" fill="#222">Mansarovar <tspan fill="#0a8f7a" font-weight="bold">110</tspan></text>
+<circle cx="1424.3" cy="3245.4" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="1438.3" y="3257.4" font-size="13" text-anchor="start" fill="#222">Khandeshwar <tspan fill="#0a8f7a" font-weight="bold">111</tspan></text>
+<circle cx="1507.0" cy="3302.7" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="1521.0" y="3314.7" font-size="13" text-anchor="start" fill="#222">Panvel <tspan fill="#0a8f7a" font-weight="bold">112</tspan></text>
+<circle cx="707.3" cy="3167.5" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="721.3" y="3179.5" font-size="13" text-anchor="start" fill="#222">King&#x27;s Circle <tspan fill="#0a8f7a" font-weight="bold">113</tspan></text>
+<circle cx="673.7" cy="3138.8" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="687.7" y="3150.8" font-size="13" text-anchor="start" fill="#222">Mahim Junction <tspan fill="#0a8f7a" font-weight="bold">114</tspan></text>
+<circle cx="654.4" cy="3092.9" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="668.4" y="3104.9" font-size="13" text-anchor="start" fill="#222">Bandra <tspan fill="#0a8f7a" font-weight="bold">115</tspan></text>
+<circle cx="653.9" cy="3050.5" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="667.9" y="3062.5" font-size="13" text-anchor="start" fill="#222">Khar Road <tspan fill="#0a8f7a" font-weight="bold">116</tspan></text>
+<circle cx="659.0" cy="3008.0" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="673.0" y="3020.0" font-size="13" text-anchor="start" fill="#222">Santacruz <tspan fill="#0a8f7a" font-weight="bold">117</tspan></text>
+<circle cx="665.8" cy="2949.2" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="679.8" y="2961.2" font-size="13" text-anchor="start" fill="#222">Vile Parle <tspan fill="#0a8f7a" font-weight="bold">118</tspan></text>
+<circle cx="673.1" cy="2885.8" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="687.1" y="2897.8" font-size="13" text-anchor="start" fill="#222">Andheri <tspan fill="#0a8f7a" font-weight="bold">119</tspan></text>
+<circle cx="680.7" cy="2833.3" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="694.7" y="2845.3" font-size="13" text-anchor="start" fill="#222">Jogeshwari <tspan fill="#0a8f7a" font-weight="bold">120</tspan></text>
+<circle cx="684.4" cy="2785.6" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="698.4" y="2797.6" font-size="13" text-anchor="start" fill="#222">Ram Mandir <tspan fill="#0a8f7a" font-weight="bold">121</tspan></text>
+<circle cx="682.6" cy="2741.3" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<text x="696.6" y="2753.3" font-size="13" text-anchor="start" fill="#222">Goregaon <tspan fill="#0a8f7a" font-weight="bold">122</tspan></text>
+<circle cx="1063.5" cy="2672.1" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1077.5" y="2680.1" font-size="13" text-anchor="start" fill="#222">Thane <tspan fill="#8a3fbf" font-weight="bold">123</tspan></text>
+<circle cx="1119.9" cy="2690.4" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1133.9" y="2698.4" font-size="13" text-anchor="start" fill="#222">Digha Gaon <tspan fill="#8a3fbf" font-weight="bold">124</tspan></text>
+<circle cx="1134.9" cy="2761.6" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1148.9" y="2769.6" font-size="13" text-anchor="start" fill="#222">Airoli <tspan fill="#8a3fbf" font-weight="bold">125</tspan></text>
+<circle cx="1145.1" cy="2831.6" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1159.1" y="2839.6" font-size="13" text-anchor="start" fill="#222">Rabale <tspan fill="#8a3fbf" font-weight="bold">126</tspan></text>
+<circle cx="1157.9" cy="2896.7" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1171.9" y="2904.7" font-size="13" text-anchor="start" fill="#222">Ghansoli <tspan fill="#8a3fbf" font-weight="bold">127</tspan></text>
+<circle cx="1170.8" cy="2938.5" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1184.8" y="2946.5" font-size="13" text-anchor="start" fill="#222">Koparkhairane <tspan fill="#8a3fbf" font-weight="bold">128</tspan></text>
+<circle cx="1190.1" cy="3025.2" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1204.1" y="3033.2" font-size="13" text-anchor="start" fill="#222">Turbhe <tspan fill="#8a3fbf" font-weight="bold">129</tspan></text>
+<circle cx="1165.4" cy="3057.7" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1179.4" y="3065.7" font-size="13" text-anchor="start" fill="#222">Sanpada <tspan fill="#8a3fbf" font-weight="bold">130</tspan></text>
+<circle cx="1132.9" cy="3066.3" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1146.9" y="3074.3" font-size="13" text-anchor="start" fill="#222">Vashi <tspan fill="#8a3fbf" font-weight="bold">131</tspan></text>
+<circle cx="1191.8" cy="3090.1" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1205.8" y="3098.1" font-size="13" text-anchor="start" fill="#222">Juinagar <tspan fill="#8a3fbf" font-weight="bold">132</tspan></text>
+<circle cx="1191.5" cy="3161.4" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1205.5" y="3169.4" font-size="13" text-anchor="start" fill="#222">Nerul <tspan fill="#8a3fbf" font-weight="bold">133</tspan></text>
+<circle cx="1194.5" cy="3199.1" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1208.5" y="3207.1" font-size="13" text-anchor="start" fill="#222">Seawoods-Darave-Karave <tspan fill="#8a3fbf" font-weight="bold">134</tspan></text>
+<circle cx="1254.8" cy="3208.1" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1268.8" y="3216.1" font-size="13" text-anchor="start" fill="#222">CBD Belapur <tspan fill="#8a3fbf" font-weight="bold">135</tspan></text>
+<circle cx="1315.7" cy="3186.2" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1329.7" y="3194.2" font-size="13" text-anchor="start" fill="#222">Kharghar <tspan fill="#8a3fbf" font-weight="bold">136</tspan></text>
+<circle cx="1380.1" cy="3216.3" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1394.1" y="3224.3" font-size="13" text-anchor="start" fill="#222">Mansarovar <tspan fill="#8a3fbf" font-weight="bold">137</tspan></text>
+<circle cx="1424.3" cy="3245.4" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1438.3" y="3253.4" font-size="13" text-anchor="start" fill="#222">Khandeshwar <tspan fill="#8a3fbf" font-weight="bold">138</tspan></text>
+<circle cx="1507.0" cy="3302.7" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<text x="1521.0" y="3310.7" font-size="13" text-anchor="start" fill="#222">Panvel <tspan fill="#8a3fbf" font-weight="bold">139</tspan></text>
+<circle cx="1191.5" cy="3161.4" r="9" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<text x="1205.5" y="3175.4" font-size="13" text-anchor="start" fill="#222">Nerul <tspan fill="#d6336c" font-weight="bold">140</tspan></text>
+<circle cx="1194.5" cy="3199.1" r="9" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<text x="1208.5" y="3213.1" font-size="13" text-anchor="start" fill="#222">Seawoods-Darave-Karave <tspan fill="#d6336c" font-weight="bold">141</tspan></text>
+<circle cx="1254.8" cy="3208.1" r="9" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<text x="1268.8" y="3222.1" font-size="13" text-anchor="start" fill="#222">CBD Belapur <tspan fill="#d6336c" font-weight="bold">142</tspan></text>
+<circle cx="1240.3" cy="3301.1" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<text x="1254.3" y="3315.1" font-size="13" text-anchor="start" fill="#222">Targhar <tspan fill="#d6336c" font-weight="bold">143</tspan></text>
+<circle cx="1210.3" cy="3348.3" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<text x="1224.3" y="3362.3" font-size="13" text-anchor="start" fill="#222">Bamandongri <tspan fill="#d6336c" font-weight="bold">144</tspan></text>
+<circle cx="1179.3" cy="3397.2" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<text x="1193.3" y="3411.2" font-size="13" text-anchor="start" fill="#222">Kharkopar <tspan fill="#d6336c" font-weight="bold">145</tspan></text>
+<circle cx="1184.5" cy="3559.3" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<text x="1198.5" y="3573.3" font-size="13" text-anchor="start" fill="#222">Shematikhar <tspan fill="#d6336c" font-weight="bold">146</tspan></text>
+<circle cx="1099.8" cy="3595.1" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<text x="1113.8" y="3609.1" font-size="13" text-anchor="start" fill="#222">Nhava Sheva <tspan fill="#d6336c" font-weight="bold">147</tspan></text>
+<circle cx="1030.2" cy="3648.6" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<text x="1044.2" y="3662.6" font-size="13" text-anchor="start" fill="#222">Dronagiri <tspan fill="#d6336c" font-weight="bold">148</tspan></text>
+<circle cx="993.3" cy="3657.9" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<text x="1007.3" y="3671.9" font-size="13" text-anchor="start" fill="#222">Uran <tspan fill="#d6336c" font-weight="bold">149</tspan></text>
+<rect x="30" y="4044" width="22" height="6" fill="#e07b00"/><text x="60" y="4054" font-size="14">Western (37 stations)</text>
+<rect x="30" y="4062" width="22" height="6" fill="#1f5fbf"/><text x="60" y="4072" font-size="14">Central (51 stations)</text>
+<rect x="30" y="4080" width="22" height="6" fill="#0a8f7a"/><text x="60" y="4090" font-size="14">Harbour (35 stations)</text>
+<rect x="30" y="4098" width="22" height="6" fill="#8a3fbf"/><text x="60" y="4108" font-size="14">Trans-Harbour (17 stations)</text>
+<rect x="30" y="4116" width="22" height="6" fill="#d6336c"/><text x="60" y="4126" font-size="14">Port (Nerul-Uran) (10 stations)</text>
+<text x="330" y="4066" font-size="12" fill="#555">Number after each name = LED slot (up LED = 2×slot, down LED = 2×slot+1). Ring = station shared by more than one line.</text>
+<text x="330" y="4086" font-size="12" fill="#555">Positions: © OpenStreetMap contributors (ODbL). Station names/codes/order: Wikipedia (CC BY-SA 4.0). Unofficial; from the community GTFS feed.</text>
+</svg>

@@ -1,0 +1,625 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="chain" viewBox="0 0 1902 1850" width="1902" font-family="sans-serif"><rect width="100%" height="100%" fill="#fff"/><text x="60" y="40" font-size="22" font-weight="bold" fill="#e07b00">Western line — 37 stations, 74 LEDs</text>
+<text x="60" y="82" font-size="12" fill="#666">main</text>
+<line x1="70" y1="156" x2="1726" y2="156" stroke="#e07b00" stroke-width="7" stroke-linecap="round"/>
+<circle cx="70" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="65" cy="134" r="4" fill="#2e9e44"/><circle cx="75" cy="134" r="4" fill="#f0a000"/>
+<text x="70" y="124" font-size="9" text-anchor="middle" fill="#444">0</text>
+<text transform="translate(74,172) rotate(55)" font-size="11" fill="#222">Churchgate</text>
+<circle cx="116" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="111" cy="134" r="4" fill="#2e9e44"/><circle cx="121" cy="134" r="4" fill="#f0a000"/>
+<text x="116" y="124" font-size="9" text-anchor="middle" fill="#444">1</text>
+<text transform="translate(120,172) rotate(55)" font-size="11" fill="#222">Marine Lines</text>
+<circle cx="162" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="157" cy="134" r="4" fill="#2e9e44"/><circle cx="167" cy="134" r="4" fill="#f0a000"/>
+<text x="162" y="124" font-size="9" text-anchor="middle" fill="#444">2</text>
+<text transform="translate(166,172) rotate(55)" font-size="11" fill="#222">Charni Road</text>
+<circle cx="208" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="203" cy="134" r="4" fill="#2e9e44"/><circle cx="213" cy="134" r="4" fill="#f0a000"/>
+<text x="208" y="124" font-size="9" text-anchor="middle" fill="#444">3</text>
+<text transform="translate(212,172) rotate(55)" font-size="11" fill="#222">Grant Road</text>
+<circle cx="254" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="249" cy="134" r="4" fill="#2e9e44"/><circle cx="259" cy="134" r="4" fill="#f0a000"/>
+<text x="254" y="124" font-size="9" text-anchor="middle" fill="#444">4</text>
+<text transform="translate(258,172) rotate(55)" font-size="11" fill="#222">Mumbai Central</text>
+<circle cx="300" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="295" cy="134" r="4" fill="#2e9e44"/><circle cx="305" cy="134" r="4" fill="#f0a000"/>
+<text x="300" y="124" font-size="9" text-anchor="middle" fill="#444">5</text>
+<text transform="translate(304,172) rotate(55)" font-size="11" fill="#222">Mahalaxmi</text>
+<circle cx="346" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="341" cy="134" r="4" fill="#2e9e44"/><circle cx="351" cy="134" r="4" fill="#f0a000"/>
+<text x="346" y="124" font-size="9" text-anchor="middle" fill="#444">6</text>
+<text transform="translate(350,172) rotate(55)" font-size="11" fill="#222">Lower Parel</text>
+<circle cx="392" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="387" cy="134" r="4" fill="#2e9e44"/><circle cx="397" cy="134" r="4" fill="#f0a000"/>
+<text x="392" y="124" font-size="9" text-anchor="middle" fill="#444">7</text>
+<text transform="translate(396,172) rotate(55)" font-size="11" fill="#222">Prabhadevi</text>
+<circle cx="438" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="433" cy="134" r="4" fill="#2e9e44"/><circle cx="443" cy="134" r="4" fill="#f0a000"/>
+<text x="438" y="124" font-size="9" text-anchor="middle" fill="#444">8</text>
+<text transform="translate(442,172) rotate(55)" font-size="11" fill="#222">Dadar</text>
+<circle cx="484" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="479" cy="134" r="4" fill="#2e9e44"/><circle cx="489" cy="134" r="4" fill="#f0a000"/>
+<text x="484" y="124" font-size="9" text-anchor="middle" fill="#444">9</text>
+<text transform="translate(488,172) rotate(55)" font-size="11" fill="#222">Matunga Road</text>
+<circle cx="530" cy="156" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="525" cy="134" r="4" fill="#2e9e44"/><circle cx="535" cy="134" r="4" fill="#f0a000"/>
+<text x="530" y="124" font-size="9" text-anchor="middle" fill="#444">10</text>
+<text transform="translate(534,172) rotate(55)" font-size="11" fill="#222">Mahim Junction</text>
+<circle cx="576" cy="156" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="571" cy="134" r="4" fill="#2e9e44"/><circle cx="581" cy="134" r="4" fill="#f0a000"/>
+<text x="576" y="124" font-size="9" text-anchor="middle" fill="#444">11</text>
+<text transform="translate(580,172) rotate(55)" font-size="11" fill="#222">Bandra</text>
+<circle cx="622" cy="156" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="617" cy="134" r="4" fill="#2e9e44"/><circle cx="627" cy="134" r="4" fill="#f0a000"/>
+<text x="622" y="124" font-size="9" text-anchor="middle" fill="#444">12</text>
+<text transform="translate(626,172) rotate(55)" font-size="11" fill="#222">Khar Road</text>
+<circle cx="668" cy="156" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="663" cy="134" r="4" fill="#2e9e44"/><circle cx="673" cy="134" r="4" fill="#f0a000"/>
+<text x="668" y="124" font-size="9" text-anchor="middle" fill="#444">13</text>
+<text transform="translate(672,172) rotate(55)" font-size="11" fill="#222">Santacruz</text>
+<circle cx="714" cy="156" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="709" cy="134" r="4" fill="#2e9e44"/><circle cx="719" cy="134" r="4" fill="#f0a000"/>
+<text x="714" y="124" font-size="9" text-anchor="middle" fill="#444">14</text>
+<text transform="translate(718,172) rotate(55)" font-size="11" fill="#222">Vile Parle</text>
+<circle cx="760" cy="156" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="755" cy="134" r="4" fill="#2e9e44"/><circle cx="765" cy="134" r="4" fill="#f0a000"/>
+<text x="760" y="124" font-size="9" text-anchor="middle" fill="#444">15</text>
+<text transform="translate(764,172) rotate(55)" font-size="11" fill="#222">Andheri</text>
+<circle cx="806" cy="156" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="801" cy="134" r="4" fill="#2e9e44"/><circle cx="811" cy="134" r="4" fill="#f0a000"/>
+<text x="806" y="124" font-size="9" text-anchor="middle" fill="#444">16</text>
+<text transform="translate(810,172) rotate(55)" font-size="11" fill="#222">Jogeshwari</text>
+<circle cx="852" cy="156" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="847" cy="134" r="4" fill="#2e9e44"/><circle cx="857" cy="134" r="4" fill="#f0a000"/>
+<text x="852" y="124" font-size="9" text-anchor="middle" fill="#444">17</text>
+<text transform="translate(856,172) rotate(55)" font-size="11" fill="#222">Ram Mandir</text>
+<circle cx="898" cy="156" r="9" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="893" cy="134" r="4" fill="#2e9e44"/><circle cx="903" cy="134" r="4" fill="#f0a000"/>
+<text x="898" y="124" font-size="9" text-anchor="middle" fill="#444">18</text>
+<text transform="translate(902,172) rotate(55)" font-size="11" fill="#222">Goregaon</text>
+<circle cx="944" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="939" cy="134" r="4" fill="#2e9e44"/><circle cx="949" cy="134" r="4" fill="#f0a000"/>
+<text x="944" y="124" font-size="9" text-anchor="middle" fill="#444">19</text>
+<text transform="translate(948,172) rotate(55)" font-size="11" fill="#222">Malad</text>
+<circle cx="990" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="985" cy="134" r="4" fill="#2e9e44"/><circle cx="995" cy="134" r="4" fill="#f0a000"/>
+<text x="990" y="124" font-size="9" text-anchor="middle" fill="#444">20</text>
+<text transform="translate(994,172) rotate(55)" font-size="11" fill="#222">Kandivli</text>
+<circle cx="1036" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1031" cy="134" r="4" fill="#2e9e44"/><circle cx="1041" cy="134" r="4" fill="#f0a000"/>
+<text x="1036" y="124" font-size="9" text-anchor="middle" fill="#444">21</text>
+<text transform="translate(1040,172) rotate(55)" font-size="11" fill="#222">Borivali</text>
+<circle cx="1082" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1077" cy="134" r="4" fill="#2e9e44"/><circle cx="1087" cy="134" r="4" fill="#f0a000"/>
+<text x="1082" y="124" font-size="9" text-anchor="middle" fill="#444">22</text>
+<text transform="translate(1086,172) rotate(55)" font-size="11" fill="#222">Dahisar</text>
+<circle cx="1128" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1123" cy="134" r="4" fill="#2e9e44"/><circle cx="1133" cy="134" r="4" fill="#f0a000"/>
+<text x="1128" y="124" font-size="9" text-anchor="middle" fill="#444">23</text>
+<text transform="translate(1132,172) rotate(55)" font-size="11" fill="#222">Mira Road</text>
+<circle cx="1174" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1169" cy="134" r="4" fill="#2e9e44"/><circle cx="1179" cy="134" r="4" fill="#f0a000"/>
+<text x="1174" y="124" font-size="9" text-anchor="middle" fill="#444">24</text>
+<text transform="translate(1178,172) rotate(55)" font-size="11" fill="#222">Bhayandar</text>
+<circle cx="1220" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1215" cy="134" r="4" fill="#2e9e44"/><circle cx="1225" cy="134" r="4" fill="#f0a000"/>
+<text x="1220" y="124" font-size="9" text-anchor="middle" fill="#444">25</text>
+<text transform="translate(1224,172) rotate(55)" font-size="11" fill="#222">Naigaon</text>
+<circle cx="1266" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1261" cy="134" r="4" fill="#2e9e44"/><circle cx="1271" cy="134" r="4" fill="#f0a000"/>
+<text x="1266" y="124" font-size="9" text-anchor="middle" fill="#444">26</text>
+<text transform="translate(1270,172) rotate(55)" font-size="11" fill="#222">Vasai Road</text>
+<circle cx="1312" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1307" cy="134" r="4" fill="#2e9e44"/><circle cx="1317" cy="134" r="4" fill="#f0a000"/>
+<text x="1312" y="124" font-size="9" text-anchor="middle" fill="#444">27</text>
+<text transform="translate(1316,172) rotate(55)" font-size="11" fill="#222">Nallasopara</text>
+<circle cx="1358" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1353" cy="134" r="4" fill="#2e9e44"/><circle cx="1363" cy="134" r="4" fill="#f0a000"/>
+<text x="1358" y="124" font-size="9" text-anchor="middle" fill="#444">28</text>
+<text transform="translate(1362,172) rotate(55)" font-size="11" fill="#222">Virar</text>
+<circle cx="1404" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1399" cy="134" r="4" fill="#2e9e44"/><circle cx="1409" cy="134" r="4" fill="#f0a000"/>
+<text x="1404" y="124" font-size="9" text-anchor="middle" fill="#444">29</text>
+<text transform="translate(1408,172) rotate(55)" font-size="11" fill="#c00">Vaitarna</text>
+<circle cx="1450" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1445" cy="134" r="4" fill="#2e9e44"/><circle cx="1455" cy="134" r="4" fill="#f0a000"/>
+<text x="1450" y="124" font-size="9" text-anchor="middle" fill="#444">30</text>
+<text transform="translate(1454,172) rotate(55)" font-size="11" fill="#c00">Saphale</text>
+<circle cx="1496" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1491" cy="134" r="4" fill="#2e9e44"/><circle cx="1501" cy="134" r="4" fill="#f0a000"/>
+<text x="1496" y="124" font-size="9" text-anchor="middle" fill="#444">31</text>
+<text transform="translate(1500,172) rotate(55)" font-size="11" fill="#c00">Kelve Road</text>
+<circle cx="1542" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1537" cy="134" r="4" fill="#2e9e44"/><circle cx="1547" cy="134" r="4" fill="#f0a000"/>
+<text x="1542" y="124" font-size="9" text-anchor="middle" fill="#444">32</text>
+<text transform="translate(1546,172) rotate(55)" font-size="11" fill="#c00">Palghar</text>
+<circle cx="1588" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1583" cy="134" r="4" fill="#2e9e44"/><circle cx="1593" cy="134" r="4" fill="#f0a000"/>
+<text x="1588" y="124" font-size="9" text-anchor="middle" fill="#444">33</text>
+<text transform="translate(1592,172) rotate(55)" font-size="11" fill="#c00">Umroli</text>
+<circle cx="1634" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1629" cy="134" r="4" fill="#2e9e44"/><circle cx="1639" cy="134" r="4" fill="#f0a000"/>
+<text x="1634" y="124" font-size="9" text-anchor="middle" fill="#444">34</text>
+<text transform="translate(1638,172) rotate(55)" font-size="11" fill="#c00">Boisar</text>
+<circle cx="1680" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1675" cy="134" r="4" fill="#2e9e44"/><circle cx="1685" cy="134" r="4" fill="#f0a000"/>
+<text x="1680" y="124" font-size="9" text-anchor="middle" fill="#444">35</text>
+<text transform="translate(1684,172) rotate(55)" font-size="11" fill="#c00">Vangaon</text>
+<circle cx="1726" cy="156" r="6" fill="#fff" stroke="#e07b00" stroke-width="3"/>
+<circle cx="1721" cy="134" r="4" fill="#2e9e44"/><circle cx="1731" cy="134" r="4" fill="#f0a000"/>
+<text x="1726" y="124" font-size="9" text-anchor="middle" fill="#444">36</text>
+<text transform="translate(1730,172) rotate(55)" font-size="11" fill="#c00">Dahanu Road</text>
+<text x="60" y="264" font-size="22" font-weight="bold" fill="#1f5fbf">Central line — 51 stations, 102 LEDs</text>
+<text x="60" y="306" font-size="12" fill="#666">main</text>
+<line x1="70" y1="380" x2="1220" y2="380" stroke="#1f5fbf" stroke-width="7" stroke-linecap="round"/>
+<circle cx="70" cy="380" r="9" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="65" cy="358" r="4" fill="#2e9e44"/><circle cx="75" cy="358" r="4" fill="#f0a000"/>
+<text x="70" y="348" font-size="9" text-anchor="middle" fill="#444">37</text>
+<text transform="translate(74,396) rotate(55)" font-size="11" fill="#222">CSMT</text>
+<circle cx="116" cy="380" r="9" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="111" cy="358" r="4" fill="#2e9e44"/><circle cx="121" cy="358" r="4" fill="#f0a000"/>
+<text x="116" y="348" font-size="9" text-anchor="middle" fill="#444">38</text>
+<text transform="translate(120,396) rotate(55)" font-size="11" fill="#222">Masjid</text>
+<circle cx="162" cy="380" r="9" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="157" cy="358" r="4" fill="#2e9e44"/><circle cx="167" cy="358" r="4" fill="#f0a000"/>
+<text x="162" y="348" font-size="9" text-anchor="middle" fill="#444">39</text>
+<text transform="translate(166,396) rotate(55)" font-size="11" fill="#222">Sandhurst Road</text>
+<circle cx="208" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="203" cy="358" r="4" fill="#2e9e44"/><circle cx="213" cy="358" r="4" fill="#f0a000"/>
+<text x="208" y="348" font-size="9" text-anchor="middle" fill="#444">40</text>
+<text transform="translate(212,396) rotate(55)" font-size="11" fill="#222">Byculla</text>
+<circle cx="254" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="249" cy="358" r="4" fill="#2e9e44"/><circle cx="259" cy="358" r="4" fill="#f0a000"/>
+<text x="254" y="348" font-size="9" text-anchor="middle" fill="#444">41</text>
+<text transform="translate(258,396) rotate(55)" font-size="11" fill="#222">Chinchpokli</text>
+<circle cx="300" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="295" cy="358" r="4" fill="#2e9e44"/><circle cx="305" cy="358" r="4" fill="#f0a000"/>
+<text x="300" y="348" font-size="9" text-anchor="middle" fill="#444">42</text>
+<text transform="translate(304,396) rotate(55)" font-size="11" fill="#222">Currey Road</text>
+<circle cx="346" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="341" cy="358" r="4" fill="#2e9e44"/><circle cx="351" cy="358" r="4" fill="#f0a000"/>
+<text x="346" y="348" font-size="9" text-anchor="middle" fill="#444">43</text>
+<text transform="translate(350,396) rotate(55)" font-size="11" fill="#222">Parel</text>
+<circle cx="392" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="387" cy="358" r="4" fill="#2e9e44"/><circle cx="397" cy="358" r="4" fill="#f0a000"/>
+<text x="392" y="348" font-size="9" text-anchor="middle" fill="#444">44</text>
+<text transform="translate(396,396) rotate(55)" font-size="11" fill="#222">Dadar</text>
+<circle cx="438" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="433" cy="358" r="4" fill="#2e9e44"/><circle cx="443" cy="358" r="4" fill="#f0a000"/>
+<text x="438" y="348" font-size="9" text-anchor="middle" fill="#444">45</text>
+<text transform="translate(442,396) rotate(55)" font-size="11" fill="#222">Matunga</text>
+<circle cx="484" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="479" cy="358" r="4" fill="#2e9e44"/><circle cx="489" cy="358" r="4" fill="#f0a000"/>
+<text x="484" y="348" font-size="9" text-anchor="middle" fill="#444">46</text>
+<text transform="translate(488,396) rotate(55)" font-size="11" fill="#222">Sion</text>
+<circle cx="530" cy="380" r="9" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="525" cy="358" r="4" fill="#2e9e44"/><circle cx="535" cy="358" r="4" fill="#f0a000"/>
+<text x="530" y="348" font-size="9" text-anchor="middle" fill="#444">47</text>
+<text transform="translate(534,396) rotate(55)" font-size="11" fill="#222">Kurla</text>
+<circle cx="576" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="571" cy="358" r="4" fill="#2e9e44"/><circle cx="581" cy="358" r="4" fill="#f0a000"/>
+<text x="576" y="348" font-size="9" text-anchor="middle" fill="#444">48</text>
+<text transform="translate(580,396) rotate(55)" font-size="11" fill="#222">Vidyavihar</text>
+<circle cx="622" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="617" cy="358" r="4" fill="#2e9e44"/><circle cx="627" cy="358" r="4" fill="#f0a000"/>
+<text x="622" y="348" font-size="9" text-anchor="middle" fill="#444">49</text>
+<text transform="translate(626,396) rotate(55)" font-size="11" fill="#222">Ghatkopar</text>
+<circle cx="668" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="663" cy="358" r="4" fill="#2e9e44"/><circle cx="673" cy="358" r="4" fill="#f0a000"/>
+<text x="668" y="348" font-size="9" text-anchor="middle" fill="#444">50</text>
+<text transform="translate(672,396) rotate(55)" font-size="11" fill="#222">Vikhroli</text>
+<circle cx="714" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="709" cy="358" r="4" fill="#2e9e44"/><circle cx="719" cy="358" r="4" fill="#f0a000"/>
+<text x="714" y="348" font-size="9" text-anchor="middle" fill="#444">51</text>
+<text transform="translate(718,396) rotate(55)" font-size="11" fill="#222">Kanjur Marg</text>
+<circle cx="760" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="755" cy="358" r="4" fill="#2e9e44"/><circle cx="765" cy="358" r="4" fill="#f0a000"/>
+<text x="760" y="348" font-size="9" text-anchor="middle" fill="#444">52</text>
+<text transform="translate(764,396) rotate(55)" font-size="11" fill="#222">Bhandup</text>
+<circle cx="806" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="801" cy="358" r="4" fill="#2e9e44"/><circle cx="811" cy="358" r="4" fill="#f0a000"/>
+<text x="806" y="348" font-size="9" text-anchor="middle" fill="#444">53</text>
+<text transform="translate(810,396) rotate(55)" font-size="11" fill="#222">Nahur</text>
+<circle cx="852" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="847" cy="358" r="4" fill="#2e9e44"/><circle cx="857" cy="358" r="4" fill="#f0a000"/>
+<text x="852" y="348" font-size="9" text-anchor="middle" fill="#444">54</text>
+<text transform="translate(856,396) rotate(55)" font-size="11" fill="#222">Mulund</text>
+<circle cx="898" cy="380" r="9" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="893" cy="358" r="4" fill="#2e9e44"/><circle cx="903" cy="358" r="4" fill="#f0a000"/>
+<text x="898" y="348" font-size="9" text-anchor="middle" fill="#444">55</text>
+<text transform="translate(902,396) rotate(55)" font-size="11" fill="#222">Thane</text>
+<circle cx="944" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="939" cy="358" r="4" fill="#2e9e44"/><circle cx="949" cy="358" r="4" fill="#f0a000"/>
+<text x="944" y="348" font-size="9" text-anchor="middle" fill="#444">56</text>
+<text transform="translate(948,396) rotate(55)" font-size="11" fill="#222">Kalwa</text>
+<circle cx="990" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="985" cy="358" r="4" fill="#2e9e44"/><circle cx="995" cy="358" r="4" fill="#f0a000"/>
+<text x="990" y="348" font-size="9" text-anchor="middle" fill="#444">57</text>
+<text transform="translate(994,396) rotate(55)" font-size="11" fill="#222">Mumbra</text>
+<circle cx="1036" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="1031" cy="358" r="4" fill="#2e9e44"/><circle cx="1041" cy="358" r="4" fill="#f0a000"/>
+<text x="1036" y="348" font-size="9" text-anchor="middle" fill="#444">58</text>
+<text transform="translate(1040,396) rotate(55)" font-size="11" fill="#222">Diva Junction</text>
+<circle cx="1082" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="1077" cy="358" r="4" fill="#2e9e44"/><circle cx="1087" cy="358" r="4" fill="#f0a000"/>
+<text x="1082" y="348" font-size="9" text-anchor="middle" fill="#444">59</text>
+<text transform="translate(1086,396) rotate(55)" font-size="11" fill="#c00">Kopar</text>
+<circle cx="1128" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="1123" cy="358" r="4" fill="#2e9e44"/><circle cx="1133" cy="358" r="4" fill="#f0a000"/>
+<text x="1128" y="348" font-size="9" text-anchor="middle" fill="#444">60</text>
+<text transform="translate(1132,396) rotate(55)" font-size="11" fill="#222">Dombivli</text>
+<circle cx="1174" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="1169" cy="358" r="4" fill="#2e9e44"/><circle cx="1179" cy="358" r="4" fill="#f0a000"/>
+<text x="1174" y="348" font-size="9" text-anchor="middle" fill="#444">61</text>
+<text transform="translate(1178,396) rotate(55)" font-size="11" fill="#c00">Thakurli</text>
+<circle cx="1220" cy="380" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="1215" cy="358" r="4" fill="#2e9e44"/><circle cx="1225" cy="358" r="4" fill="#f0a000"/>
+<text x="1220" y="348" font-size="9" text-anchor="middle" fill="#444">62</text>
+<text transform="translate(1224,396) rotate(55)" font-size="11" fill="#222">Kalyan Junction</text>
+<text x="60" y="456" font-size="12" fill="#666">Khopoli branch</text>
+<line x1="70" y1="530" x2="668" y2="530" stroke="#1f5fbf" stroke-width="7" stroke-linecap="round"/>
+<circle cx="70" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="65" cy="508" r="4" fill="#2e9e44"/><circle cx="75" cy="508" r="4" fill="#f0a000"/>
+<text x="70" y="498" font-size="9" text-anchor="middle" fill="#444">63</text>
+<text transform="translate(74,546) rotate(55)" font-size="11" fill="#c00">Vithalwadi</text>
+<circle cx="116" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="111" cy="508" r="4" fill="#2e9e44"/><circle cx="121" cy="508" r="4" fill="#f0a000"/>
+<text x="116" y="498" font-size="9" text-anchor="middle" fill="#444">64</text>
+<text transform="translate(120,546) rotate(55)" font-size="11" fill="#c00">Ulhasnagar</text>
+<circle cx="162" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="157" cy="508" r="4" fill="#2e9e44"/><circle cx="167" cy="508" r="4" fill="#f0a000"/>
+<text x="162" y="498" font-size="9" text-anchor="middle" fill="#444">65</text>
+<text transform="translate(166,546) rotate(55)" font-size="11" fill="#c00">Ambarnath</text>
+<circle cx="208" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="203" cy="508" r="4" fill="#2e9e44"/><circle cx="213" cy="508" r="4" fill="#f0a000"/>
+<text x="208" y="498" font-size="9" text-anchor="middle" fill="#444">66</text>
+<text transform="translate(212,546) rotate(55)" font-size="11" fill="#c00">Badlapur</text>
+<circle cx="254" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="249" cy="508" r="4" fill="#2e9e44"/><circle cx="259" cy="508" r="4" fill="#f0a000"/>
+<text x="254" y="498" font-size="9" text-anchor="middle" fill="#444">67</text>
+<text transform="translate(258,546) rotate(55)" font-size="11" fill="#c00">Vangani</text>
+<circle cx="300" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="295" cy="508" r="4" fill="#2e9e44"/><circle cx="305" cy="508" r="4" fill="#f0a000"/>
+<text x="300" y="498" font-size="9" text-anchor="middle" fill="#444">68</text>
+<text transform="translate(304,546) rotate(55)" font-size="11" fill="#c00">Shelu</text>
+<circle cx="346" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="341" cy="508" r="4" fill="#2e9e44"/><circle cx="351" cy="508" r="4" fill="#f0a000"/>
+<text x="346" y="498" font-size="9" text-anchor="middle" fill="#444">69</text>
+<text transform="translate(350,546) rotate(55)" font-size="11" fill="#c00">Neral Junction</text>
+<circle cx="392" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="387" cy="508" r="4" fill="#2e9e44"/><circle cx="397" cy="508" r="4" fill="#f0a000"/>
+<text x="392" y="498" font-size="9" text-anchor="middle" fill="#444">70</text>
+<text transform="translate(396,546) rotate(55)" font-size="11" fill="#c00">Bhivpuri Road</text>
+<circle cx="438" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="433" cy="508" r="4" fill="#2e9e44"/><circle cx="443" cy="508" r="4" fill="#f0a000"/>
+<text x="438" y="498" font-size="9" text-anchor="middle" fill="#444">71</text>
+<text transform="translate(442,546) rotate(55)" font-size="11" fill="#c00">Karjat</text>
+<circle cx="484" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="479" cy="508" r="4" fill="#2e9e44"/><circle cx="489" cy="508" r="4" fill="#f0a000"/>
+<text x="484" y="498" font-size="9" text-anchor="middle" fill="#444">72</text>
+<text transform="translate(488,546) rotate(55)" font-size="11" fill="#c00">Palasdhari</text>
+<circle cx="530" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="525" cy="508" r="4" fill="#2e9e44"/><circle cx="535" cy="508" r="4" fill="#f0a000"/>
+<text x="530" y="498" font-size="9" text-anchor="middle" fill="#444">73</text>
+<text transform="translate(534,546) rotate(55)" font-size="11" fill="#c00">Kelavli</text>
+<circle cx="576" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="571" cy="508" r="4" fill="#2e9e44"/><circle cx="581" cy="508" r="4" fill="#f0a000"/>
+<text x="576" y="498" font-size="9" text-anchor="middle" fill="#444">74</text>
+<text transform="translate(580,546) rotate(55)" font-size="11" fill="#c00">Dolavli</text>
+<circle cx="622" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="617" cy="508" r="4" fill="#2e9e44"/><circle cx="627" cy="508" r="4" fill="#f0a000"/>
+<text x="622" y="498" font-size="9" text-anchor="middle" fill="#444">75</text>
+<text transform="translate(626,546) rotate(55)" font-size="11" fill="#c00">Lowjee</text>
+<circle cx="668" cy="530" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="663" cy="508" r="4" fill="#2e9e44"/><circle cx="673" cy="508" r="4" fill="#f0a000"/>
+<text x="668" y="498" font-size="9" text-anchor="middle" fill="#444">76</text>
+<text transform="translate(672,546) rotate(55)" font-size="11" fill="#c00">Khopoli</text>
+<text x="60" y="606" font-size="12" fill="#666">Kasara branch</text>
+<line x1="70" y1="680" x2="530" y2="680" stroke="#1f5fbf" stroke-width="7" stroke-linecap="round"/>
+<circle cx="70" cy="680" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="65" cy="658" r="4" fill="#2e9e44"/><circle cx="75" cy="658" r="4" fill="#f0a000"/>
+<text x="70" y="648" font-size="9" text-anchor="middle" fill="#444">77</text>
+<text transform="translate(74,696) rotate(55)" font-size="11" fill="#c00">Shahad</text>
+<circle cx="116" cy="680" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="111" cy="658" r="4" fill="#2e9e44"/><circle cx="121" cy="658" r="4" fill="#f0a000"/>
+<text x="116" y="648" font-size="9" text-anchor="middle" fill="#444">78</text>
+<text transform="translate(120,696) rotate(55)" font-size="11" fill="#c00">Ambivli</text>
+<circle cx="162" cy="680" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="157" cy="658" r="4" fill="#2e9e44"/><circle cx="167" cy="658" r="4" fill="#f0a000"/>
+<text x="162" y="648" font-size="9" text-anchor="middle" fill="#444">79</text>
+<text transform="translate(166,696) rotate(55)" font-size="11" fill="#c00">Titwala</text>
+<circle cx="208" cy="680" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="203" cy="658" r="4" fill="#2e9e44"/><circle cx="213" cy="658" r="4" fill="#f0a000"/>
+<text x="208" y="648" font-size="9" text-anchor="middle" fill="#444">80</text>
+<text transform="translate(212,696) rotate(55)" font-size="11" fill="#c00">Khadavli</text>
+<circle cx="254" cy="680" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="249" cy="658" r="4" fill="#2e9e44"/><circle cx="259" cy="658" r="4" fill="#f0a000"/>
+<text x="254" y="648" font-size="9" text-anchor="middle" fill="#444">81</text>
+<text transform="translate(258,696) rotate(55)" font-size="11" fill="#c00">Vasind</text>
+<circle cx="300" cy="680" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="295" cy="658" r="4" fill="#2e9e44"/><circle cx="305" cy="658" r="4" fill="#f0a000"/>
+<text x="300" y="648" font-size="9" text-anchor="middle" fill="#444">82</text>
+<text transform="translate(304,696) rotate(55)" font-size="11" fill="#c00">Asangaon</text>
+<circle cx="346" cy="680" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="341" cy="658" r="4" fill="#2e9e44"/><circle cx="351" cy="658" r="4" fill="#f0a000"/>
+<text x="346" y="648" font-size="9" text-anchor="middle" fill="#444">83</text>
+<text transform="translate(350,696) rotate(55)" font-size="11" fill="#c00">Atgaon</text>
+<circle cx="392" cy="680" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="387" cy="658" r="4" fill="#2e9e44"/><circle cx="397" cy="658" r="4" fill="#f0a000"/>
+<text x="392" y="648" font-size="9" text-anchor="middle" fill="#444">84</text>
+<text transform="translate(396,696) rotate(55)" font-size="11" fill="#c00">Thansit</text>
+<circle cx="438" cy="680" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="433" cy="658" r="4" fill="#2e9e44"/><circle cx="443" cy="658" r="4" fill="#f0a000"/>
+<text x="438" y="648" font-size="9" text-anchor="middle" fill="#444">85</text>
+<text transform="translate(442,696) rotate(55)" font-size="11" fill="#c00">Khardi</text>
+<circle cx="484" cy="680" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="479" cy="658" r="4" fill="#2e9e44"/><circle cx="489" cy="658" r="4" fill="#f0a000"/>
+<text x="484" y="648" font-size="9" text-anchor="middle" fill="#444">86</text>
+<text transform="translate(488,696) rotate(55)" font-size="11" fill="#c00">Umbermali</text>
+<circle cx="530" cy="680" r="6" fill="#fff" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="525" cy="658" r="4" fill="#2e9e44"/><circle cx="535" cy="658" r="4" fill="#f0a000"/>
+<text x="530" y="648" font-size="9" text-anchor="middle" fill="#444">87</text>
+<text transform="translate(534,696) rotate(55)" font-size="11" fill="#c00">Kasara</text>
+<text x="60" y="788" font-size="22" font-weight="bold" fill="#0a8f7a">Harbour line — 35 stations, 70 LEDs</text>
+<text x="60" y="830" font-size="12" fill="#666">main</text>
+<line x1="70" y1="904" x2="392" y2="904" stroke="#0a8f7a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="70" cy="904" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="65" cy="882" r="4" fill="#2e9e44"/><circle cx="75" cy="882" r="4" fill="#f0a000"/>
+<text x="70" y="872" font-size="9" text-anchor="middle" fill="#444">88</text>
+<text transform="translate(74,920) rotate(55)" font-size="11" fill="#222">CSMT</text>
+<circle cx="116" cy="904" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="111" cy="882" r="4" fill="#2e9e44"/><circle cx="121" cy="882" r="4" fill="#f0a000"/>
+<text x="116" y="872" font-size="9" text-anchor="middle" fill="#444">89</text>
+<text transform="translate(120,920) rotate(55)" font-size="11" fill="#222">Masjid</text>
+<circle cx="162" cy="904" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="157" cy="882" r="4" fill="#2e9e44"/><circle cx="167" cy="882" r="4" fill="#f0a000"/>
+<text x="162" y="872" font-size="9" text-anchor="middle" fill="#444">90</text>
+<text transform="translate(166,920) rotate(55)" font-size="11" fill="#222">Sandhurst Road</text>
+<circle cx="208" cy="904" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="203" cy="882" r="4" fill="#2e9e44"/><circle cx="213" cy="882" r="4" fill="#f0a000"/>
+<text x="208" y="872" font-size="9" text-anchor="middle" fill="#444">91</text>
+<text transform="translate(212,920) rotate(55)" font-size="11" fill="#222">Dockyard Road</text>
+<circle cx="254" cy="904" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="249" cy="882" r="4" fill="#2e9e44"/><circle cx="259" cy="882" r="4" fill="#f0a000"/>
+<text x="254" y="872" font-size="9" text-anchor="middle" fill="#444">92</text>
+<text transform="translate(258,920) rotate(55)" font-size="11" fill="#222">Reay Road</text>
+<circle cx="300" cy="904" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="295" cy="882" r="4" fill="#2e9e44"/><circle cx="305" cy="882" r="4" fill="#f0a000"/>
+<text x="300" y="872" font-size="9" text-anchor="middle" fill="#444">93</text>
+<text transform="translate(304,920) rotate(55)" font-size="11" fill="#222">Cotton Green</text>
+<circle cx="346" cy="904" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="341" cy="882" r="4" fill="#2e9e44"/><circle cx="351" cy="882" r="4" fill="#f0a000"/>
+<text x="346" y="872" font-size="9" text-anchor="middle" fill="#444">94</text>
+<text transform="translate(350,920) rotate(55)" font-size="11" fill="#222">Sewri</text>
+<circle cx="392" cy="904" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="387" cy="882" r="4" fill="#2e9e44"/><circle cx="397" cy="882" r="4" fill="#f0a000"/>
+<text x="392" y="872" font-size="9" text-anchor="middle" fill="#444">95</text>
+<text transform="translate(396,920) rotate(55)" font-size="11" fill="#222">Wadala Road</text>
+<text x="60" y="980" font-size="12" fill="#666">Panvel branch</text>
+<line x1="70" y1="1054" x2="806" y2="1054" stroke="#0a8f7a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="70" cy="1054" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="65" cy="1032" r="4" fill="#2e9e44"/><circle cx="75" cy="1032" r="4" fill="#f0a000"/>
+<text x="70" y="1022" font-size="9" text-anchor="middle" fill="#444">96</text>
+<text transform="translate(74,1070) rotate(55)" font-size="11" fill="#222">Guru Tegh Bahadur Nagar</text>
+<circle cx="116" cy="1054" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="111" cy="1032" r="4" fill="#2e9e44"/><circle cx="121" cy="1032" r="4" fill="#f0a000"/>
+<text x="116" y="1022" font-size="9" text-anchor="middle" fill="#444">97</text>
+<text transform="translate(120,1070) rotate(55)" font-size="11" fill="#c00">Chunabhatti</text>
+<circle cx="162" cy="1054" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="157" cy="1032" r="4" fill="#2e9e44"/><circle cx="167" cy="1032" r="4" fill="#f0a000"/>
+<text x="162" y="1022" font-size="9" text-anchor="middle" fill="#444">98</text>
+<text transform="translate(166,1070) rotate(55)" font-size="11" fill="#222">Kurla</text>
+<circle cx="208" cy="1054" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="203" cy="1032" r="4" fill="#2e9e44"/><circle cx="213" cy="1032" r="4" fill="#f0a000"/>
+<text x="208" y="1022" font-size="9" text-anchor="middle" fill="#444">99</text>
+<text transform="translate(212,1070) rotate(55)" font-size="11" fill="#222">Tilak Nagar</text>
+<circle cx="254" cy="1054" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="249" cy="1032" r="4" fill="#2e9e44"/><circle cx="259" cy="1032" r="4" fill="#f0a000"/>
+<text x="254" y="1022" font-size="9" text-anchor="middle" fill="#444">100</text>
+<text transform="translate(258,1070) rotate(55)" font-size="11" fill="#222">Chembur</text>
+<circle cx="300" cy="1054" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="295" cy="1032" r="4" fill="#2e9e44"/><circle cx="305" cy="1032" r="4" fill="#f0a000"/>
+<text x="300" y="1022" font-size="9" text-anchor="middle" fill="#444">101</text>
+<text transform="translate(304,1070) rotate(55)" font-size="11" fill="#222">Govandi</text>
+<circle cx="346" cy="1054" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="341" cy="1032" r="4" fill="#2e9e44"/><circle cx="351" cy="1032" r="4" fill="#f0a000"/>
+<text x="346" y="1022" font-size="9" text-anchor="middle" fill="#444">102</text>
+<text transform="translate(350,1070) rotate(55)" font-size="11" fill="#222">Mankhurd</text>
+<circle cx="392" cy="1054" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="387" cy="1032" r="4" fill="#2e9e44"/><circle cx="397" cy="1032" r="4" fill="#f0a000"/>
+<text x="392" y="1022" font-size="9" text-anchor="middle" fill="#444">103</text>
+<text transform="translate(396,1070) rotate(55)" font-size="11" fill="#222">Vashi</text>
+<circle cx="438" cy="1054" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="433" cy="1032" r="4" fill="#2e9e44"/><circle cx="443" cy="1032" r="4" fill="#f0a000"/>
+<text x="438" y="1022" font-size="9" text-anchor="middle" fill="#444">104</text>
+<text transform="translate(442,1070) rotate(55)" font-size="11" fill="#222">Sanpada</text>
+<circle cx="484" cy="1054" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="479" cy="1032" r="4" fill="#2e9e44"/><circle cx="489" cy="1032" r="4" fill="#f0a000"/>
+<text x="484" y="1022" font-size="9" text-anchor="middle" fill="#444">105</text>
+<text transform="translate(488,1070) rotate(55)" font-size="11" fill="#222">Juinagar</text>
+<circle cx="530" cy="1054" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="525" cy="1032" r="4" fill="#2e9e44"/><circle cx="535" cy="1032" r="4" fill="#f0a000"/>
+<text x="530" y="1022" font-size="9" text-anchor="middle" fill="#444">106</text>
+<text transform="translate(534,1070) rotate(55)" font-size="11" fill="#222">Nerul</text>
+<circle cx="576" cy="1054" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="571" cy="1032" r="4" fill="#2e9e44"/><circle cx="581" cy="1032" r="4" fill="#f0a000"/>
+<text x="576" y="1022" font-size="9" text-anchor="middle" fill="#444">107</text>
+<text transform="translate(580,1070) rotate(55)" font-size="11" fill="#222">Seawoods-Darave</text>
+<circle cx="622" cy="1054" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="617" cy="1032" r="4" fill="#2e9e44"/><circle cx="627" cy="1032" r="4" fill="#f0a000"/>
+<text x="622" y="1022" font-size="9" text-anchor="middle" fill="#444">108</text>
+<text transform="translate(626,1070) rotate(55)" font-size="11" fill="#222">CBD Belapur</text>
+<circle cx="668" cy="1054" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="663" cy="1032" r="4" fill="#2e9e44"/><circle cx="673" cy="1032" r="4" fill="#f0a000"/>
+<text x="668" y="1022" font-size="9" text-anchor="middle" fill="#444">109</text>
+<text transform="translate(672,1070) rotate(55)" font-size="11" fill="#222">Kharghar</text>
+<circle cx="714" cy="1054" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="709" cy="1032" r="4" fill="#2e9e44"/><circle cx="719" cy="1032" r="4" fill="#f0a000"/>
+<text x="714" y="1022" font-size="9" text-anchor="middle" fill="#444">110</text>
+<text transform="translate(718,1070) rotate(55)" font-size="11" fill="#222">Mansarovar</text>
+<circle cx="760" cy="1054" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="755" cy="1032" r="4" fill="#2e9e44"/><circle cx="765" cy="1032" r="4" fill="#f0a000"/>
+<text x="760" y="1022" font-size="9" text-anchor="middle" fill="#444">111</text>
+<text transform="translate(764,1070) rotate(55)" font-size="11" fill="#222">Khandeshwar</text>
+<circle cx="806" cy="1054" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="801" cy="1032" r="4" fill="#2e9e44"/><circle cx="811" cy="1032" r="4" fill="#f0a000"/>
+<text x="806" y="1022" font-size="9" text-anchor="middle" fill="#444">112</text>
+<text transform="translate(810,1070) rotate(55)" font-size="11" fill="#222">Panvel</text>
+<text x="60" y="1130" font-size="12" fill="#666">Goregaon branch</text>
+<line x1="70" y1="1204" x2="484" y2="1204" stroke="#0a8f7a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="70" cy="1204" r="6" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="65" cy="1182" r="4" fill="#2e9e44"/><circle cx="75" cy="1182" r="4" fill="#f0a000"/>
+<text x="70" y="1172" font-size="9" text-anchor="middle" fill="#444">113</text>
+<text transform="translate(74,1220) rotate(55)" font-size="11" fill="#222">King&#x27;s Circle</text>
+<circle cx="116" cy="1204" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="111" cy="1182" r="4" fill="#2e9e44"/><circle cx="121" cy="1182" r="4" fill="#f0a000"/>
+<text x="116" y="1172" font-size="9" text-anchor="middle" fill="#444">114</text>
+<text transform="translate(120,1220) rotate(55)" font-size="11" fill="#c00">Mahim Junction</text>
+<circle cx="162" cy="1204" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="157" cy="1182" r="4" fill="#2e9e44"/><circle cx="167" cy="1182" r="4" fill="#f0a000"/>
+<text x="162" y="1172" font-size="9" text-anchor="middle" fill="#444">115</text>
+<text transform="translate(166,1220) rotate(55)" font-size="11" fill="#222">Bandra</text>
+<circle cx="208" cy="1204" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="203" cy="1182" r="4" fill="#2e9e44"/><circle cx="213" cy="1182" r="4" fill="#f0a000"/>
+<text x="208" y="1172" font-size="9" text-anchor="middle" fill="#444">116</text>
+<text transform="translate(212,1220) rotate(55)" font-size="11" fill="#222">Khar Road</text>
+<circle cx="254" cy="1204" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="249" cy="1182" r="4" fill="#2e9e44"/><circle cx="259" cy="1182" r="4" fill="#f0a000"/>
+<text x="254" y="1172" font-size="9" text-anchor="middle" fill="#444">117</text>
+<text transform="translate(258,1220) rotate(55)" font-size="11" fill="#222">Santacruz</text>
+<circle cx="300" cy="1204" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="295" cy="1182" r="4" fill="#2e9e44"/><circle cx="305" cy="1182" r="4" fill="#f0a000"/>
+<text x="300" y="1172" font-size="9" text-anchor="middle" fill="#444">118</text>
+<text transform="translate(304,1220) rotate(55)" font-size="11" fill="#222">Vile Parle</text>
+<circle cx="346" cy="1204" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="341" cy="1182" r="4" fill="#2e9e44"/><circle cx="351" cy="1182" r="4" fill="#f0a000"/>
+<text x="346" y="1172" font-size="9" text-anchor="middle" fill="#444">119</text>
+<text transform="translate(350,1220) rotate(55)" font-size="11" fill="#c00">Andheri</text>
+<circle cx="392" cy="1204" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="387" cy="1182" r="4" fill="#2e9e44"/><circle cx="397" cy="1182" r="4" fill="#f0a000"/>
+<text x="392" y="1172" font-size="9" text-anchor="middle" fill="#444">120</text>
+<text transform="translate(396,1220) rotate(55)" font-size="11" fill="#c00">Jogeshwari</text>
+<circle cx="438" cy="1204" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="433" cy="1182" r="4" fill="#2e9e44"/><circle cx="443" cy="1182" r="4" fill="#f0a000"/>
+<text x="438" y="1172" font-size="9" text-anchor="middle" fill="#444">121</text>
+<text transform="translate(442,1220) rotate(55)" font-size="11" fill="#c00">Ram Mandir</text>
+<circle cx="484" cy="1204" r="9" fill="#fff" stroke="#0a8f7a" stroke-width="3"/>
+<circle cx="479" cy="1182" r="4" fill="#2e9e44"/><circle cx="489" cy="1182" r="4" fill="#f0a000"/>
+<text x="484" y="1172" font-size="9" text-anchor="middle" fill="#444">122</text>
+<text transform="translate(488,1220) rotate(55)" font-size="11" fill="#222">Goregaon</text>
+<text x="60" y="1312" font-size="22" font-weight="bold" fill="#8a3fbf">Trans-Harbour line — 17 stations, 34 LEDs</text>
+<text x="60" y="1354" font-size="12" fill="#666">main</text>
+<line x1="70" y1="1428" x2="806" y2="1428" stroke="#8a3fbf" stroke-width="7" stroke-linecap="round"/>
+<circle cx="70" cy="1428" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="65" cy="1406" r="4" fill="#2e9e44"/><circle cx="75" cy="1406" r="4" fill="#f0a000"/>
+<text x="70" y="1396" font-size="9" text-anchor="middle" fill="#444">123</text>
+<text transform="translate(74,1444) rotate(55)" font-size="11" fill="#222">Thane</text>
+<circle cx="116" cy="1428" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="111" cy="1406" r="4" fill="#2e9e44"/><circle cx="121" cy="1406" r="4" fill="#f0a000"/>
+<text x="116" y="1396" font-size="9" text-anchor="middle" fill="#444">124</text>
+<text transform="translate(120,1444) rotate(55)" font-size="11" fill="#c00">Digha Gaon</text>
+<circle cx="162" cy="1428" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="157" cy="1406" r="4" fill="#2e9e44"/><circle cx="167" cy="1406" r="4" fill="#f0a000"/>
+<text x="162" y="1396" font-size="9" text-anchor="middle" fill="#444">125</text>
+<text transform="translate(166,1444) rotate(55)" font-size="11" fill="#222">Airoli</text>
+<circle cx="208" cy="1428" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="203" cy="1406" r="4" fill="#2e9e44"/><circle cx="213" cy="1406" r="4" fill="#f0a000"/>
+<text x="208" y="1396" font-size="9" text-anchor="middle" fill="#444">126</text>
+<text transform="translate(212,1444) rotate(55)" font-size="11" fill="#222">Rabale</text>
+<circle cx="254" cy="1428" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="249" cy="1406" r="4" fill="#2e9e44"/><circle cx="259" cy="1406" r="4" fill="#f0a000"/>
+<text x="254" y="1396" font-size="9" text-anchor="middle" fill="#444">127</text>
+<text transform="translate(258,1444) rotate(55)" font-size="11" fill="#222">Ghansoli</text>
+<circle cx="300" cy="1428" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="295" cy="1406" r="4" fill="#2e9e44"/><circle cx="305" cy="1406" r="4" fill="#f0a000"/>
+<text x="300" y="1396" font-size="9" text-anchor="middle" fill="#444">128</text>
+<text transform="translate(304,1444) rotate(55)" font-size="11" fill="#222">Koparkhairane</text>
+<circle cx="346" cy="1428" r="6" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="341" cy="1406" r="4" fill="#2e9e44"/><circle cx="351" cy="1406" r="4" fill="#f0a000"/>
+<text x="346" y="1396" font-size="9" text-anchor="middle" fill="#444">129</text>
+<text transform="translate(350,1444) rotate(55)" font-size="11" fill="#222">Turbhe</text>
+<circle cx="392" cy="1428" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="387" cy="1406" r="4" fill="#2e9e44"/><circle cx="397" cy="1406" r="4" fill="#f0a000"/>
+<text x="392" y="1396" font-size="9" text-anchor="middle" fill="#444">130</text>
+<text transform="translate(396,1444) rotate(55)" font-size="11" fill="#222">Sanpada</text>
+<circle cx="438" cy="1428" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="433" cy="1406" r="4" fill="#2e9e44"/><circle cx="443" cy="1406" r="4" fill="#f0a000"/>
+<text x="438" y="1396" font-size="9" text-anchor="middle" fill="#444">131</text>
+<text transform="translate(442,1444) rotate(55)" font-size="11" fill="#222">Vashi</text>
+<circle cx="484" cy="1428" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="479" cy="1406" r="4" fill="#2e9e44"/><circle cx="489" cy="1406" r="4" fill="#f0a000"/>
+<text x="484" y="1396" font-size="9" text-anchor="middle" fill="#444">132</text>
+<text transform="translate(488,1444) rotate(55)" font-size="11" fill="#222">Juinagar</text>
+<circle cx="530" cy="1428" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="525" cy="1406" r="4" fill="#2e9e44"/><circle cx="535" cy="1406" r="4" fill="#f0a000"/>
+<text x="530" y="1396" font-size="9" text-anchor="middle" fill="#444">133</text>
+<text transform="translate(534,1444) rotate(55)" font-size="11" fill="#222">Nerul</text>
+<circle cx="576" cy="1428" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="571" cy="1406" r="4" fill="#2e9e44"/><circle cx="581" cy="1406" r="4" fill="#f0a000"/>
+<text x="576" y="1396" font-size="9" text-anchor="middle" fill="#444">134</text>
+<text transform="translate(580,1444) rotate(55)" font-size="11" fill="#222">Seawoods-Darave</text>
+<circle cx="622" cy="1428" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="617" cy="1406" r="4" fill="#2e9e44"/><circle cx="627" cy="1406" r="4" fill="#f0a000"/>
+<text x="622" y="1396" font-size="9" text-anchor="middle" fill="#444">135</text>
+<text transform="translate(626,1444) rotate(55)" font-size="11" fill="#222">CBD Belapur</text>
+<circle cx="668" cy="1428" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="663" cy="1406" r="4" fill="#2e9e44"/><circle cx="673" cy="1406" r="4" fill="#f0a000"/>
+<text x="668" y="1396" font-size="9" text-anchor="middle" fill="#444">136</text>
+<text transform="translate(672,1444) rotate(55)" font-size="11" fill="#222">Kharghar</text>
+<circle cx="714" cy="1428" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="709" cy="1406" r="4" fill="#2e9e44"/><circle cx="719" cy="1406" r="4" fill="#f0a000"/>
+<text x="714" y="1396" font-size="9" text-anchor="middle" fill="#444">137</text>
+<text transform="translate(718,1444) rotate(55)" font-size="11" fill="#222">Mansarovar</text>
+<circle cx="760" cy="1428" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="755" cy="1406" r="4" fill="#2e9e44"/><circle cx="765" cy="1406" r="4" fill="#f0a000"/>
+<text x="760" y="1396" font-size="9" text-anchor="middle" fill="#444">138</text>
+<text transform="translate(764,1444) rotate(55)" font-size="11" fill="#222">Khandeshwar</text>
+<circle cx="806" cy="1428" r="9" fill="#fff" stroke="#8a3fbf" stroke-width="3"/>
+<circle cx="801" cy="1406" r="4" fill="#2e9e44"/><circle cx="811" cy="1406" r="4" fill="#f0a000"/>
+<text x="806" y="1396" font-size="9" text-anchor="middle" fill="#444">139</text>
+<text transform="translate(810,1444) rotate(55)" font-size="11" fill="#222">Panvel</text>
+<text x="60" y="1536" font-size="22" font-weight="bold" fill="#d6336c">Port (Nerul-Uran) line — 10 stations, 20 LEDs</text>
+<text x="60" y="1578" font-size="12" fill="#666">main</text>
+<line x1="70" y1="1652" x2="484" y2="1652" stroke="#d6336c" stroke-width="7" stroke-linecap="round"/>
+<circle cx="70" cy="1652" r="9" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<circle cx="65" cy="1630" r="4" fill="#2e9e44"/><circle cx="75" cy="1630" r="4" fill="#f0a000"/>
+<text x="70" y="1620" font-size="9" text-anchor="middle" fill="#444">140</text>
+<text transform="translate(74,1668) rotate(55)" font-size="11" fill="#c00">Nerul</text>
+<circle cx="116" cy="1652" r="9" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<circle cx="111" cy="1630" r="4" fill="#2e9e44"/><circle cx="121" cy="1630" r="4" fill="#f0a000"/>
+<text x="116" y="1620" font-size="9" text-anchor="middle" fill="#444">141</text>
+<text transform="translate(120,1668) rotate(55)" font-size="11" fill="#c00">Seawoods-Darave</text>
+<circle cx="162" cy="1652" r="9" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<circle cx="157" cy="1630" r="4" fill="#2e9e44"/><circle cx="167" cy="1630" r="4" fill="#f0a000"/>
+<text x="162" y="1620" font-size="9" text-anchor="middle" fill="#444">142</text>
+<text transform="translate(166,1668) rotate(55)" font-size="11" fill="#c00">CBD Belapur</text>
+<circle cx="208" cy="1652" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<circle cx="203" cy="1630" r="4" fill="#2e9e44"/><circle cx="213" cy="1630" r="4" fill="#f0a000"/>
+<text x="208" y="1620" font-size="9" text-anchor="middle" fill="#444">143</text>
+<text transform="translate(212,1668) rotate(55)" font-size="11" fill="#c00">Targhar</text>
+<circle cx="254" cy="1652" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<circle cx="249" cy="1630" r="4" fill="#2e9e44"/><circle cx="259" cy="1630" r="4" fill="#f0a000"/>
+<text x="254" y="1620" font-size="9" text-anchor="middle" fill="#444">144</text>
+<text transform="translate(258,1668) rotate(55)" font-size="11" fill="#c00">Bamandongri</text>
+<circle cx="300" cy="1652" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<circle cx="295" cy="1630" r="4" fill="#2e9e44"/><circle cx="305" cy="1630" r="4" fill="#f0a000"/>
+<text x="300" y="1620" font-size="9" text-anchor="middle" fill="#444">145</text>
+<text transform="translate(304,1668) rotate(55)" font-size="11" fill="#c00">Kharkopar</text>
+<circle cx="346" cy="1652" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<circle cx="341" cy="1630" r="4" fill="#2e9e44"/><circle cx="351" cy="1630" r="4" fill="#f0a000"/>
+<text x="346" y="1620" font-size="9" text-anchor="middle" fill="#444">146</text>
+<text transform="translate(350,1668) rotate(55)" font-size="11" fill="#c00">Shematikhar</text>
+<circle cx="392" cy="1652" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<circle cx="387" cy="1630" r="4" fill="#2e9e44"/><circle cx="397" cy="1630" r="4" fill="#f0a000"/>
+<text x="392" y="1620" font-size="9" text-anchor="middle" fill="#444">147</text>
+<text transform="translate(396,1668) rotate(55)" font-size="11" fill="#c00">Nhava Sheva</text>
+<circle cx="438" cy="1652" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<circle cx="433" cy="1630" r="4" fill="#2e9e44"/><circle cx="443" cy="1630" r="4" fill="#f0a000"/>
+<text x="438" y="1620" font-size="9" text-anchor="middle" fill="#444">148</text>
+<text transform="translate(442,1668) rotate(55)" font-size="11" fill="#c00">Dronagiri</text>
+<circle cx="484" cy="1652" r="6" fill="#fff" stroke="#d6336c" stroke-width="3"/>
+<circle cx="479" cy="1630" r="4" fill="#2e9e44"/><circle cx="489" cy="1630" r="4" fill="#f0a000"/>
+<text x="484" y="1620" font-size="9" text-anchor="middle" fill="#444">149</text>
+<text transform="translate(488,1668) rotate(55)" font-size="11" fill="#c00">Uran</text>
+<text x="60" y="1790" font-size="12" fill="#444">Each station = one green (UP) + one amber (DOWN) LED; number = LED slot. Red name = not in Sajid's current list. Ring = interchange (same station on several lines).</text>
+<text x="60" y="1810" font-size="12" fill="#444">Branches (Khopoli, Kasara, Panvel, Goregaon) are separate rows that start from the junction station. Station data © OpenStreetMap contributors (ODbL) / Wikipedia (CC BY-SA 4.0). Unofficial.</text></svg>
